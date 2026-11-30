@@ -105,12 +105,38 @@ public class RecipeIndexTest
 	}
 
 	@Test
-	public void aRecipeIsNotListedTwiceInOneSection()
+	public void bothNightshadesArePrimariesForWeaponPoisonPlusPlus()
 	{
-		// weapon poison++ names the same item as both its primary and alternate primary
-		Section section = section(ItemID.STACKABLE_NIGHTSHADE, ItemRole.PRIMARY).get();
+		Section farmed = section(ItemID.STACKABLE_NIGHTSHADE, ItemRole.PRIMARY).get();
+		Section cave = section(ItemID.NIGHTSHADE, ItemRole.PRIMARY).get();
 
-		assertEquals(1, names(section).stream().filter("Weapon poison++"::equals).count());
+		assertEquals(Collections.singletonList("Weapon poison++"), names(farmed));
+		assertEquals(Collections.singletonList("Weapon poison++"), names(cave));
+	}
+
+	@Test
+	public void coconutMilkAntidotesUseTheirOwnUnfinishedPotions()
+	{
+		assertEquals(
+			Collections.singletonList("Antidote+"),
+			names(section(ItemID.UNFINISHED_ANTIDOTE_, ItemRole.UNFINISHED).get()));
+		assertEquals(
+			Collections.singletonList("Antidote++"),
+			names(section(ItemID.UNFINISHED_ANTIDOTE__, ItemRole.UNFINISHED).get()));
+		assertFalse(names(section(ItemID.TOADFLAXVIAL, ItemRole.UNFINISHED).get()).contains("Antidote+"));
+		assertFalse(names(section(ItemID.IRITVIAL, ItemRole.UNFINISHED).get()).contains("Antidote++"));
+		assertFalse(names(section(ItemID.HARRALANDERVIAL, ItemRole.UNFINISHED).get()).contains("Guthix rest tea"));
+	}
+
+	@Test
+	public void crystalDustAndCrystalShardShareDivinePotionRecipes()
+	{
+		Section dust = section(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED, ItemRole.PRIMARY).get();
+		Section shard = section(ItemID.PRIF_CRYSTAL_SHARD, ItemRole.PRIMARY).get();
+
+		assertEquals(names(shard), names(dust));
+		assertEquals(8, dust.getRecipes().size());
+		assertTrue(INDEX.sectionsOf(ItemID.SOTE_CRYSTAL_DUST).isEmpty());
 	}
 
 	@Test

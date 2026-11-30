@@ -142,9 +142,13 @@ public final class TooltipRenderer
 	{
 		StringBuilder line = new StringBuilder(levelPrefix(recipe));
 		line.append(recipe.getName());
-		if (config.showPotionBase() && recipe.getBase() > 0)
+		if (config.showPotionBase())
 		{
-			line.append(" [").append(colorWrap(itemName.apply(recipe.getBase()), PURPLE)).append("]");
+			String baseText = base(recipe);
+			if (!baseText.isEmpty())
+			{
+				line.append(" [").append(colorWrap(baseText, PURPLE)).append("]");
+			}
 		}
 
 		List<String> ingredients = new ArrayList<>();
@@ -161,6 +165,17 @@ public final class TooltipRenderer
 			line.append(" (").append(String.join(" - ", ingredients)).append(")");
 		}
 		return line.toString();
+	}
+
+	private String base(Recipe recipe)
+	{
+		List<String> bases = new ArrayList<>();
+		if (recipe.getBase() > 0)
+		{
+			bases.add(itemName.apply(recipe.getBase()));
+		}
+		bases.addAll(recipe.getComplexBases());
+		return String.join(", ", bases);
 	}
 
 	private String levelPrefix(Recipe recipe)

@@ -115,7 +115,7 @@ public class TooltipRendererTest
 			"Requirements for Attack potion:\n" +
 				"lvl 3: Attack potion (1st: #249 - 2nd: #221)\n" +
 				"Base for:\n" +
-				"lvl 4: Attack mix (2nd: #11324)\n",
+				"lvl 4: Attack mix [Attack potion] (2nd: #11324)\n",
 			plain(ItemID._4DOSE1ATTACK));
 	}
 
@@ -235,7 +235,7 @@ public class TooltipRendererTest
 			"Requirements for Attack potion:\n" +
 				"Attack potion (2nd: #221)\n" +
 				"Base for:\n" +
-				"Attack mix (2nd: #11324)\n",
+				"Attack mix [Attack potion] (2nd: #11324)\n",
 			plain(ItemID._4DOSE1ATTACK, config));
 
 		config.secondaryIngredients = false;
@@ -243,7 +243,7 @@ public class TooltipRendererTest
 			"Requirements for Attack potion:\n" +
 				"Attack potion\n" +
 				"Base for:\n" +
-				"Attack mix\n",
+				"Attack mix [Attack potion]\n",
 			plain(ItemID._4DOSE1ATTACK, config));
 	}
 
@@ -267,7 +267,7 @@ public class TooltipRendererTest
 	{
 		String cadantine = plain(ItemID.CADANTINE);
 
-		assertTrue(cadantine, cadantine.contains("lvl 80: Bastion potion [#" + ItemID.MYQ4_BLOOD_VIAL + "] (1st: #"
+		assertTrue(cadantine, cadantine.contains("lvl 80: Bastion potion [#" + ItemID.VIAL_BLOOD + "] (1st: #"
 			+ ItemID.CADANTINE + " - 2nd: #" + ItemID.WINE_OF_ZAMORAK + ")\n"));
 		assertFalse(cadantine, cadantine.contains("Super defence ["));
 
@@ -281,7 +281,7 @@ public class TooltipRendererTest
 	{
 		String bastion = plain(ItemID._4DOSEBASTION);
 
-		assertTrue(bastion, bastion.contains("lvl 80: Bastion potion [#" + ItemID.MYQ4_BLOOD_VIAL + "]"));
+		assertTrue(bastion, bastion.contains("lvl 80: Bastion potion [#" + ItemID.VIAL_BLOOD + "]"));
 	}
 
 	@Test
@@ -294,5 +294,40 @@ public class TooltipRendererTest
 
 		assertTrue(cadantine, cadantine.contains("lvl 80: Bastion potion (1st: #"));
 		assertFalse(cadantine, cadantine.contains("["));
+
+		String amylase = plain(ItemID.AMYLASE, config);
+		assertTrue(amylase, amylase.contains("lvl 77: Stamina potion (1st: #" + ItemID.AMYLASE + ")\n"));
+		assertFalse(amylase, amylase.contains("["));
+	}
+
+	@Test
+	public void complexPotionShowsItsBasePotion()
+	{
+		assertEquals(
+			"Primary for:\n" +
+				"lvl 77: Stamina potion [Super energy] (1st: #" + ItemID.AMYLASE + ")\n",
+			plain(ItemID.AMYLASE));
+
+		assertEquals(
+			"Primary for:\n" +
+				"lvl 84: Extended antifire [Antifire potion] (1st: #" + ItemID.LAVA_SHARD + ")\n",
+			plain(ItemID.LAVA_SHARD));
+
+		String superCombat = plain(ItemID._4DOSE2COMBAT);
+		assertTrue(superCombat, superCombat.contains(
+			"lvl 90: Super combat potion [Super attack, Super strength, Super defence] (1st: #" + ItemID.TORSTOL + ")\n"));
+	}
+
+	@Test
+	public void crystalDustShowsDivinePotionRecipesWithBases()
+	{
+		String dust = plain(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED);
+		String shard = plain(ItemID.PRIF_CRYSTAL_SHARD);
+
+		assertEquals(shard, dust);
+		assertTrue(dust, dust.contains(
+			"lvl 70: Divine super attack potion [Super attack] (1st: #" + ItemID.PRIF_CRYSTAL_SHARD_CRUSHED + ")\n"));
+		assertTrue(dust, dust.contains(
+			"lvl 97: Divine super combat potion [Super combat potion] (1st: #" + ItemID.PRIF_CRYSTAL_SHARD_CRUSHED + ")\n"));
 	}
 }
