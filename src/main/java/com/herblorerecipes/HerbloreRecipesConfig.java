@@ -280,7 +280,7 @@ public interface HerbloreRecipesConfig extends Config
 		keyName = SHOW_POTION_BASE,
 		name = "Show potion base",
 		section = tooltipContentSection,
-		description = "Configure whether tooltip names the base of potions that are not made with a vial of water, e.g. a vial of blood"
+		description = "Configure whether tooltip names the base of potions that are not made with a vial of water, e.g. a vial of blood or another potion"
 	)
 	default boolean showPotionBase()
 	{

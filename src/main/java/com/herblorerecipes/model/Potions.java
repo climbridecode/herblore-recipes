@@ -89,7 +89,6 @@ public enum Potions
 			.primarySeed(ItemID.HARRALANDER_SEED)
 			.secondaries(ImmutableSet.of(ItemID.GUAM_LEAF, ItemID.MARENTILL))
 			.secondariesAlt(ImmutableSet.of(ItemID.UNIDENTIFIED_GUAM, ItemID.UNIDENTIFIED_MARENTILL))
-			.unfinishedPotion(ItemID.HARRALANDERVIAL)
 			.ids(ImmutableSet.of(ItemID.CUP_GUTHIX_REST_1, ItemID.CUP_GUTHIX_REST_2, ItemID.CUP_GUTHIX_REST_3, ItemID.CUP_GUTHIX_REST_4))
 			.build()),
 
@@ -372,7 +371,7 @@ public enum Potions
 			.grimyHerb(ItemID.UNIDENTIFIED_TOADFLAX)
 			.primarySeed(ItemID.TOADFLAX_SEED)
 			.secondaries(ImmutableSet.of(ItemID.YEW_ROOTS))
-			.unfinishedPotion(ItemID.TOADFLAXVIAL)
+			.unfinishedPotion(ItemID.UNFINISHED_ANTIDOTE_)
 			.ids(ImmutableSet.of(ItemID.ANTIDOTE_1, ItemID.ANTIDOTE_2, ItemID.ANTIDOTE_3, ItemID.ANTIDOTE_4))
 			.build()),
 
@@ -445,14 +444,14 @@ public enum Potions
 			.grimyHerb(ItemID.UNIDENTIFIED_IRIT)
 			.primarySeed(ItemID.IRIT_SEED)
 			.secondaries(ImmutableSet.of(ItemID.MAGIC_ROOTS))
-			.unfinishedPotion(ItemID.IRITVIAL)
+			.unfinishedPotion(ItemID.UNFINISHED_ANTIDOTE__)
 			.ids(ImmutableSet.of(ItemID.ANTIDOTE__1, ItemID.ANTIDOTE__2, ItemID.ANTIDOTE__3, ItemID.ANTIDOTE__4))
 			.build()),
 
 	BASTION_POTION(Potion.builder()
 			.level(80)
 			.name("Bastion potion")
-			.basicBase(ItemID.MYQ4_BLOOD_VIAL)
+			.basicBase(ItemID.VIAL_BLOOD)
 			.primary(ItemID.CADANTINE)
 			.grimyHerb(ItemID.UNIDENTIFIED_CADANTINE)
 			.primarySeed(ItemID.CADANTINE_SEED)
@@ -464,7 +463,7 @@ public enum Potions
 	BATTLEMAGE_POTION(Potion.builder()
 			.level(80)
 			.name("Battlemage potion")
-			.basicBase(ItemID.MYQ4_BLOOD_VIAL)
+			.basicBase(ItemID.VIAL_BLOOD)
 			.primary(ItemID.CADANTINE)
 			.grimyHerb(ItemID.UNIDENTIFIED_CADANTINE)
 			.primarySeed(ItemID.CADANTINE_SEED)
@@ -491,7 +490,7 @@ public enum Potions
 			.name("Weapon poison++")
 			.basicBase(ItemID.VIAL_COCONUT_MILK)
 			.primary(ItemID.STACKABLE_NIGHTSHADE)
-			.primaryAlt(ItemID.STACKABLE_NIGHTSHADE)
+			.primaryAlt(ItemID.NIGHTSHADE)
 			.secondaries(ImmutableSet.of(ItemID.POISONIVY_BERRIES))
 			.secondariesAlt(ImmutableSet.of(ItemID.POISONIVY_BUSH_SEED))
 			.unfinishedPotion(ItemID.UNFINISHED_WEAPON_POISON__)
@@ -547,7 +546,7 @@ public enum Potions
 			.level(70)
 			.name("Divine super attack potion")
 			.complexBase(ImmutableSet.of(SUPER_ATTACK.potion))
-			.primary(ItemID.SOTE_CRYSTAL_DUST)
+			.primary(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED)
 			.primaryAlt(ItemID.PRIF_CRYSTAL_SHARD)
 			.ids(ImmutableSet.of(ItemID._1DOSEDIVINEATTACK, ItemID._2DOSEDIVINEATTACK, ItemID._3DOSEDIVINEATTACK, ItemID._4DOSEDIVINEATTACK))
 			.build()),
@@ -556,7 +555,7 @@ public enum Potions
 			.level(70)
 			.name("Divine super defence potion")
 			.complexBase(ImmutableSet.of(SUPER_DEFENCE.potion))
-			.primary(ItemID.SOTE_CRYSTAL_DUST)
+			.primary(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED)
 			.primaryAlt(ItemID.PRIF_CRYSTAL_SHARD)
 			.ids(ImmutableSet.of(ItemID._1DOSEDIVINEDEFENCE, ItemID._2DOSEDIVINEDEFENCE, ItemID._3DOSEDIVINEDEFENCE, ItemID._4DOSEDIVINEDEFENCE))
 			.build()),
@@ -565,7 +564,7 @@ public enum Potions
 			.level(70)
 			.name("Divine super strength potion")
 			.complexBase(ImmutableSet.of(SUPER_STRENGTH.potion))
-			.primary(ItemID.SOTE_CRYSTAL_DUST)
+			.primary(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED)
 			.primaryAlt(ItemID.PRIF_CRYSTAL_SHARD)
 			.ids(ImmutableSet.of(ItemID._1DOSEDIVINESTRENGTH, ItemID._2DOSEDIVINESTRENGTH, ItemID._3DOSEDIVINESTRENGTH, ItemID._4DOSEDIVINESTRENGTH))
 			.build()),
@@ -574,7 +573,7 @@ public enum Potions
 			.level(74)
 			.name("Divine ranging potion")
 			.complexBase(ImmutableSet.of(RANGING_POTION.potion))
-			.primary(ItemID.SOTE_CRYSTAL_DUST)
+			.primary(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED)
 			.primaryAlt(ItemID.PRIF_CRYSTAL_SHARD)
 			.ids(ImmutableSet.of(ItemID._1DOSEDIVINERANGE, ItemID._2DOSEDIVINERANGE, ItemID._3DOSEDIVINERANGE, ItemID._4DOSEDIVINERANGE))
 			.build()),
@@ -592,7 +591,7 @@ public enum Potions
 			.level(78)
 			.name("Divine magic potion")
 			.complexBase(ImmutableSet.of(MAGIC_POTION.potion))
-			.primary(ItemID.SOTE_CRYSTAL_DUST)
+			.primary(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED)
 			.primaryAlt(ItemID.PRIF_CRYSTAL_SHARD)
 			.ids(ImmutableSet.of(ItemID._1DOSEDIVINEMAGIC, ItemID._2DOSEDIVINEMAGIC, ItemID._3DOSEDIVINEMAGIC, ItemID._4DOSEDIVINEMAGIC))
 			.build()),
@@ -610,7 +609,7 @@ public enum Potions
 			.level(86)
 			.name("Divine bastion potion")
 			.complexBase(ImmutableSet.of(BASTION_POTION.potion))
-			.primary(ItemID.SOTE_CRYSTAL_DUST)
+			.primary(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED)
 			.primaryAlt(ItemID.PRIF_CRYSTAL_SHARD)
 			.ids(ImmutableSet.of(ItemID._1DOSEDIVINEBASTION, ItemID._2DOSEDIVINEBASTION, ItemID._3DOSEDIVINEBASTION, ItemID._4DOSEDIVINEBASTION))
 			.build()),
@@ -619,7 +618,7 @@ public enum Potions
 			.level(86)
 			.name("Divine battlemage potion")
 			.complexBase(ImmutableSet.of(BATTLEMAGE_POTION.potion))
-			.primary(ItemID.SOTE_CRYSTAL_DUST)
+			.primary(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED)
 			.primaryAlt(ItemID.PRIF_CRYSTAL_SHARD)
 			.ids(ImmutableSet.of(ItemID._1DOSEDIVINEBATTLEMAGE, ItemID._2DOSEDIVINEBATTLEMAGE, ItemID._3DOSEDIVINEBATTLEMAGE, ItemID._4DOSEDIVINEBATTLEMAGE))
 			.build()),
@@ -679,7 +678,7 @@ public enum Potions
 			.level(97)
 			.name("Divine super combat potion")
 			.complexBase(ImmutableSet.of(SUPER_COMBAT_POTION.potion))
-			.primary(ItemID.SOTE_CRYSTAL_DUST)
+			.primary(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED)
 			.primaryAlt(ItemID.PRIF_CRYSTAL_SHARD)
 			.ids(ImmutableSet.of(ItemID._1DOSEDIVINECOMBAT, ItemID._2DOSEDIVINECOMBAT, ItemID._3DOSEDIVINECOMBAT, ItemID._4DOSEDIVINECOMBAT))
 			.build()),
@@ -687,7 +686,7 @@ public enum Potions
 	EXTENDED_SUPER_ANTIFIRE(Potion.builder()
 			.level(98)
 			.name("Extended super antifire")
-			.complexBase(ImmutableSet.of(ANTIFIRE_POTION.potion))
+			.complexBase(ImmutableSet.of(EXTENDED_ANTIFIRE.potion))
 			.primary(ItemID.CRUSHED_DRAGON_BONES)
 			.ids(ImmutableSet.of(ItemID._1DOSE4ANTIDRAGON, ItemID._2DOSE4ANTIDRAGON, ItemID._3DOSE4ANTIDRAGON, ItemID._4DOSE4ANTIDRAGON))
 			.build()),

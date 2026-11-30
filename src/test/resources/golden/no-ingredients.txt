@@ -14,7 +14,6 @@ Shrink-me-quick
 
 == 97
 <col=ffd700>Unfinished</col><col=eeeeee> for:</col>
-Guthix rest tea [<col=b599ff>#4460</col>]
 Compost potion
 Restore potion
 Blamish oil
@@ -31,7 +30,6 @@ Prayer potion
 <col=ffd700>Unfinished</col><col=eeeeee> for:</col>
 Super attack
 Superantipoison
-Antidote++ [<col=b599ff>#5935</col>]
 
 == 103
 <col=ffd700>Unfinished</col><col=eeeeee> for:</col>
@@ -63,247 +61,247 @@ Surge potion
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Strength potion</col>:</col>
 Strength potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Strength mix
+Strength mix [<col=b599ff>Strength potion</col>]
 
 == 115
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Strength potion</col>:</col>
 Strength potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Strength mix
+Strength mix [<col=b599ff>Strength potion</col>]
 
 == 117
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Strength potion</col>:</col>
 Strength potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Strength mix
+Strength mix [<col=b599ff>Strength potion</col>]
 
 == 119
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Strength potion</col>:</col>
 Strength potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Strength mix
+Strength mix [<col=b599ff>Strength potion</col>]
 
 == 121
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Attack potion</col>:</col>
 Attack potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Attack mix
+Attack mix [<col=b599ff>Attack potion</col>]
 
 == 123
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Attack potion</col>:</col>
 Attack potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Attack mix
+Attack mix [<col=b599ff>Attack potion</col>]
 
 == 125
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Attack potion</col>:</col>
 Attack potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Attack mix
+Attack mix [<col=b599ff>Attack potion</col>]
 
 == 127
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Restore potion</col>:</col>
 Restore potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Guthix balance
-Restore mix
+Guthix balance [<col=b599ff>Restore potion</col>]
+Restore mix [<col=b599ff>Restore potion</col>]
 
 == 129
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Restore potion</col>:</col>
 Restore potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Guthix balance
-Restore mix
+Guthix balance [<col=b599ff>Restore potion</col>]
+Restore mix [<col=b599ff>Restore potion</col>]
 
 == 131
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Restore potion</col>:</col>
 Restore potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Guthix balance
-Restore mix
+Guthix balance [<col=b599ff>Restore potion</col>]
+Restore mix [<col=b599ff>Restore potion</col>]
 
 == 133
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Defence potion</col>:</col>
 Defence potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Defence mix
+Defence mix [<col=b599ff>Defence potion</col>]
 
 == 135
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Defence potion</col>:</col>
 Defence potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Defence mix
+Defence mix [<col=b599ff>Defence potion</col>]
 
 == 137
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Defence potion</col>:</col>
 Defence potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Defence mix
+Defence mix [<col=b599ff>Defence potion</col>]
 
 == 139
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Prayer potion</col>:</col>
 Prayer potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Prayer mix
+Prayer mix [<col=b599ff>Prayer potion</col>]
 
 == 141
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Prayer potion</col>:</col>
 Prayer potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Prayer mix
+Prayer mix [<col=b599ff>Prayer potion</col>]
 
 == 143
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Prayer potion</col>:</col>
 Prayer potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Prayer mix
+Prayer mix [<col=b599ff>Prayer potion</col>]
 
 == 145
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super attack</col>:</col>
 Super attack
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super attack potion
-Super combat potion
-Superattack mix
+Divine super attack potion [<col=b599ff>Super attack</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Superattack mix [<col=b599ff>Super attack</col>]
 
 == 147
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super attack</col>:</col>
 Super attack
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super attack potion
-Super combat potion
-Superattack mix
+Divine super attack potion [<col=b599ff>Super attack</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Superattack mix [<col=b599ff>Super attack</col>]
 
 == 149
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super attack</col>:</col>
 Super attack
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super attack potion
-Super combat potion
-Superattack mix
+Divine super attack potion [<col=b599ff>Super attack</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Superattack mix [<col=b599ff>Super attack</col>]
 
 == 151
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Fishing potion</col>:</col>
 Fishing potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Fishing mix
+Fishing mix [<col=b599ff>Fishing potion</col>]
 
 == 153
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Fishing potion</col>:</col>
 Fishing potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Fishing mix
+Fishing mix [<col=b599ff>Fishing potion</col>]
 
 == 155
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Fishing potion</col>:</col>
 Fishing potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Fishing mix
+Fishing mix [<col=b599ff>Fishing potion</col>]
 
 == 157
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super strength</col>:</col>
 Super strength
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super strength potion
-Super combat potion
-Super strength mix
+Divine super strength potion [<col=b599ff>Super strength</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Super strength mix [<col=b599ff>Super strength</col>]
 
 == 159
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super strength</col>:</col>
 Super strength
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super strength potion
-Super combat potion
-Super strength mix
+Divine super strength potion [<col=b599ff>Super strength</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Super strength mix [<col=b599ff>Super strength</col>]
 
 == 161
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super strength</col>:</col>
 Super strength
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super strength potion
-Super combat potion
-Super strength mix
+Divine super strength potion [<col=b599ff>Super strength</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Super strength mix [<col=b599ff>Super strength</col>]
 
 == 163
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super defence</col>:</col>
 Super defence
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super defence potion
-Super combat potion
-Super defence mix
+Divine super defence potion [<col=b599ff>Super defence</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Super defence mix [<col=b599ff>Super defence</col>]
 
 == 165
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super defence</col>:</col>
 Super defence
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super defence potion
-Super combat potion
-Super defence mix
+Divine super defence potion [<col=b599ff>Super defence</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Super defence mix [<col=b599ff>Super defence</col>]
 
 == 167
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super defence</col>:</col>
 Super defence
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super defence potion
-Super combat potion
-Super defence mix
+Divine super defence potion [<col=b599ff>Super defence</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Super defence mix [<col=b599ff>Super defence</col>]
 
 == 169
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ranging potion</col>:</col>
 Ranging potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine ranging potion
-Ranging mix
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
+Ranging mix [<col=b599ff>Ranging potion</col>]
 
 == 171
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ranging potion</col>:</col>
 Ranging potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine ranging potion
-Ranging mix
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
+Ranging mix [<col=b599ff>Ranging potion</col>]
 
 == 173
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ranging potion</col>:</col>
 Ranging potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine ranging potion
-Ranging mix
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
+Ranging mix [<col=b599ff>Ranging potion</col>]
 
 == 175
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antipoison</col>:</col>
 Antipoison
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Antipoison mix
+Antipoison mix [<col=b599ff>Antipoison</col>]
 
 == 177
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antipoison</col>:</col>
 Antipoison
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Antipoison mix
+Antipoison mix [<col=b599ff>Antipoison</col>]
 
 == 179
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antipoison</col>:</col>
 Antipoison
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Antipoison mix
+Antipoison mix [<col=b599ff>Antipoison</col>]
 
 == 181
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Superantipoison</col>:</col>
 Superantipoison
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-poison supermix
+Anti-poison supermix [<col=b599ff>Superantipoison</col>]
 
 == 183
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Superantipoison</col>:</col>
 Superantipoison
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-poison supermix
+Anti-poison supermix [<col=b599ff>Superantipoison</col>]
 
 == 185
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Superantipoison</col>:</col>
 Superantipoison
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-poison supermix
+Anti-poison supermix [<col=b599ff>Superantipoison</col>]
 
 == 187
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Weapon poison</col>:</col>
@@ -313,19 +311,19 @@ Weapon poison
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Zamorak brew</col>:</col>
 Zamorak brew
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Zamorak mix
+Zamorak mix [<col=b599ff>Zamorak brew</col>]
 
 == 191
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Zamorak brew</col>:</col>
 Zamorak brew
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Zamorak mix
+Zamorak mix [<col=b599ff>Zamorak brew</col>]
 
 == 193
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Zamorak brew</col>:</col>
 Zamorak brew
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Zamorak mix
+Zamorak mix [<col=b599ff>Zamorak brew</col>]
 
 == 199
 <col=f8707b>Paste</col><col=eeeeee> for:</col>
@@ -403,8 +401,8 @@ Weapon poison
 Aga paste
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 Super defence
-Bastion potion [<col=b599ff>#22405</col>]
-Battlemage potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 
 == 217
 <col=f8707b>Paste</col><col=eeeeee> for:</col>
@@ -418,10 +416,10 @@ Menaphite Remedy
 <col=f8707b>Paste</col><col=eeeeee> for:</col>
 Aga paste
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Super combat potion
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 Zamorak brew
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 Surge potion
 
 == 221
@@ -447,14 +445,14 @@ Fishing potion
 
 == 235
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Sanfew serum
+Sanfew serum [<col=b599ff>Super restore</col>]
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 Antipoison
 Superantipoison
 
 == 237
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Sanfew serum
+Sanfew serum [<col=b599ff>Super restore</col>]
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 Antipoison
 Superantipoison
@@ -477,7 +475,7 @@ Antifire potion
 == 245
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 Ranging potion
-Bastion potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
 
 == 247
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -559,8 +557,8 @@ Weapon poison
 Aga paste
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 Super defence
-Bastion potion [<col=b599ff>#22405</col>]
-Battlemage potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 
 == 267
 <col=f8707b>Paste</col><col=eeeeee> for:</col>
@@ -575,8 +573,8 @@ Menaphite Remedy
 Aga paste
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 Zamorak brew
-Super combat potion
-Anti-venom+
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 Surge potion
 
 == 592
@@ -590,7 +588,7 @@ Relicym's balm
 == 1526
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 Relicym's balm
-Sanfew serum
+Sanfew serum [<col=b599ff>Super restore</col>]
 
 == 1533
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
@@ -602,7 +600,7 @@ Relicym's balm
 
 == 1550
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Guthix balance
+Guthix balance [<col=b599ff>Restore potion</col>]
 
 == 1581
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -632,121 +630,121 @@ Energy potion
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 Agility potion
 
+== 2398
+<col=00ff00>Primary</col><col=eeeeee> for:</col>
+Weapon poison++ [<col=b599ff>#5935</col>]
+
 == 2428
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Attack potion</col>:</col>
 Attack potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Attack mix
+Attack mix [<col=b599ff>Attack potion</col>]
 
 == 2430
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Restore potion</col>:</col>
 Restore potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Guthix balance
-Restore mix
+Guthix balance [<col=b599ff>Restore potion</col>]
+Restore mix [<col=b599ff>Restore potion</col>]
 
 == 2432
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Defence potion</col>:</col>
 Defence potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Defence mix
+Defence mix [<col=b599ff>Defence potion</col>]
 
 == 2434
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Prayer potion</col>:</col>
 Prayer potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Prayer mix
+Prayer mix [<col=b599ff>Prayer potion</col>]
 
 == 2436
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super attack</col>:</col>
 Super attack
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super attack potion
-Super combat potion
-Superattack mix
+Divine super attack potion [<col=b599ff>Super attack</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Superattack mix [<col=b599ff>Super attack</col>]
 
 == 2438
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Fishing potion</col>:</col>
 Fishing potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Fishing mix
+Fishing mix [<col=b599ff>Fishing potion</col>]
 
 == 2440
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super strength</col>:</col>
 Super strength
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super strength potion
-Super combat potion
-Super strength mix
+Divine super strength potion [<col=b599ff>Super strength</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Super strength mix [<col=b599ff>Super strength</col>]
 
 == 2442
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super defence</col>:</col>
 Super defence
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super defence potion
-Super combat potion
-Super defence mix
+Divine super defence potion [<col=b599ff>Super defence</col>]
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
+Super defence mix [<col=b599ff>Super defence</col>]
 
 == 2444
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ranging potion</col>:</col>
 Ranging potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine ranging potion
-Ranging mix
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
+Ranging mix [<col=b599ff>Ranging potion</col>]
 
 == 2446
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antipoison</col>:</col>
 Antipoison
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Antipoison mix
+Antipoison mix [<col=b599ff>Antipoison</col>]
 
 == 2448
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Superantipoison</col>:</col>
 Superantipoison
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-poison supermix
+Anti-poison supermix [<col=b599ff>Superantipoison</col>]
 
 == 2450
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Zamorak brew</col>:</col>
 Zamorak brew
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Zamorak mix
+Zamorak mix [<col=b599ff>Zamorak brew</col>]
 
 == 2452
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antifire potion</col>:</col>
 Antifire potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended antifire
-Super antifire potion
-Extended super antifire
-Antifire mix
+Extended antifire [<col=b599ff>Antifire potion</col>]
+Super antifire potion [<col=b599ff>Antifire potion</col>]
+Antifire mix [<col=b599ff>Antifire potion</col>]
 
 == 2454
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antifire potion</col>:</col>
 Antifire potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended antifire
-Super antifire potion
-Extended super antifire
-Antifire mix
+Extended antifire [<col=b599ff>Antifire potion</col>]
+Super antifire potion [<col=b599ff>Antifire potion</col>]
+Antifire mix [<col=b599ff>Antifire potion</col>]
 
 == 2456
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antifire potion</col>:</col>
 Antifire potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended antifire
-Super antifire potion
-Extended super antifire
-Antifire mix
+Extended antifire [<col=b599ff>Antifire potion</col>]
+Super antifire potion [<col=b599ff>Antifire potion</col>]
+Antifire mix [<col=b599ff>Antifire potion</col>]
 
 == 2458
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antifire potion</col>:</col>
 Antifire potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended antifire
-Super antifire potion
-Extended super antifire
-Antifire mix
+Extended antifire [<col=b599ff>Antifire potion</col>]
+Super antifire potion [<col=b599ff>Antifire potion</col>]
+Antifire mix [<col=b599ff>Antifire potion</col>]
 
 == 2460
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
@@ -826,7 +824,6 @@ Super restore
 <col=ffd700>Unfinished</col><col=eeeeee> for:</col>
 Agility potion
 Goblin potion
-Antidote+ [<col=b599ff>#5935</col>]
 Saradomin brew
 
 == 3004
@@ -837,137 +834,137 @@ Super restore
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Energy potion</col>:</col>
 Energy potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Energy mix
+Energy mix [<col=b599ff>Energy potion</col>]
 
 == 3010
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Energy potion</col>:</col>
 Energy potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Energy mix
+Energy mix [<col=b599ff>Energy potion</col>]
 
 == 3012
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Energy potion</col>:</col>
 Energy potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Energy mix
+Energy mix [<col=b599ff>Energy potion</col>]
 
 == 3014
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Energy potion</col>:</col>
 Energy potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Energy mix
+Energy mix [<col=b599ff>Energy potion</col>]
 
 == 3016
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super energy</col>:</col>
 Super energy
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Stamina potion
-Extreme energy potion
-Super energy mix
+Stamina potion [<col=b599ff>Super energy</col>]
+Extreme energy potion [<col=b599ff>Super energy</col>]
+Super energy mix [<col=b599ff>Super energy</col>]
 
 == 3018
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super energy</col>:</col>
 Super energy
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Stamina potion
-Extreme energy potion
-Super energy mix
+Stamina potion [<col=b599ff>Super energy</col>]
+Extreme energy potion [<col=b599ff>Super energy</col>]
+Super energy mix [<col=b599ff>Super energy</col>]
 
 == 3020
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super energy</col>:</col>
 Super energy
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Stamina potion
-Extreme energy potion
-Super energy mix
+Stamina potion [<col=b599ff>Super energy</col>]
+Extreme energy potion [<col=b599ff>Super energy</col>]
+Super energy mix [<col=b599ff>Super energy</col>]
 
 == 3022
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super energy</col>:</col>
 Super energy
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Stamina potion
-Extreme energy potion
-Super energy mix
+Stamina potion [<col=b599ff>Super energy</col>]
+Extreme energy potion [<col=b599ff>Super energy</col>]
+Super energy mix [<col=b599ff>Super energy</col>]
 
 == 3024
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super restore</col>:</col>
 Super restore
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Sanfew serum
-Super restore mix
+Sanfew serum [<col=b599ff>Super restore</col>]
+Super restore mix [<col=b599ff>Super restore</col>]
 
 == 3026
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super restore</col>:</col>
 Super restore
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Sanfew serum
-Super restore mix
+Sanfew serum [<col=b599ff>Super restore</col>]
+Super restore mix [<col=b599ff>Super restore</col>]
 
 == 3028
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super restore</col>:</col>
 Super restore
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Sanfew serum
-Super restore mix
+Sanfew serum [<col=b599ff>Super restore</col>]
+Super restore mix [<col=b599ff>Super restore</col>]
 
 == 3030
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super restore</col>:</col>
 Super restore
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Sanfew serum
-Super restore mix
+Sanfew serum [<col=b599ff>Super restore</col>]
+Super restore mix [<col=b599ff>Super restore</col>]
 
 == 3032
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Agility potion</col>:</col>
 Agility potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Agility mix
+Agility mix [<col=b599ff>Agility potion</col>]
 
 == 3034
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Agility potion</col>:</col>
 Agility potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Agility mix
+Agility mix [<col=b599ff>Agility potion</col>]
 
 == 3036
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Agility potion</col>:</col>
 Agility potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Agility mix
+Agility mix [<col=b599ff>Agility potion</col>]
 
 == 3038
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Agility potion</col>:</col>
 Agility potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Agility mix
+Agility mix [<col=b599ff>Agility potion</col>]
 
 == 3040
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic potion</col>:</col>
 Magic potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine magic potion
-Magic mix
+Divine magic potion [<col=b599ff>Magic potion</col>]
+Magic mix [<col=b599ff>Magic potion</col>]
 
 == 3042
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic potion</col>:</col>
 Magic potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine magic potion
-Magic mix
+Divine magic potion [<col=b599ff>Magic potion</col>]
+Magic mix [<col=b599ff>Magic potion</col>]
 
 == 3044
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic potion</col>:</col>
 Magic potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine magic potion
-Magic mix
+Divine magic potion [<col=b599ff>Magic potion</col>]
+Magic mix [<col=b599ff>Magic potion</col>]
 
 == 3046
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic potion</col>:</col>
 Magic potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine magic potion
-Magic mix
+Divine magic potion [<col=b599ff>Magic potion</col>]
+Magic mix [<col=b599ff>Magic potion</col>]
 
 == 3049
 <col=f8707b>Paste</col><col=eeeeee> for:</col>
@@ -987,7 +984,7 @@ Super restore
 == 3138
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 Magic potion
-Battlemage potion [<col=b599ff>#22405</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 
 == 3408
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Serum 207</col>:</col>
@@ -1029,25 +1026,25 @@ Relicym's balm
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Relicym's balm</col>:</col>
 Relicym's balm
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Relicym's mix
+Relicym's mix [<col=b599ff>Relicym's balm</col>]
 
 == 4844
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Relicym's balm</col>:</col>
 Relicym's balm
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Relicym's mix
+Relicym's mix [<col=b599ff>Relicym's balm</col>]
 
 == 4846
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Relicym's balm</col>:</col>
 Relicym's balm
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Relicym's mix
+Relicym's mix [<col=b599ff>Relicym's balm</col>]
 
 == 4848
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Relicym's balm</col>:</col>
 Relicym's balm
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Relicym's mix
+Relicym's mix [<col=b599ff>Relicym's balm</col>]
 
 == 5100
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -1144,8 +1141,8 @@ Super restore
 Aga paste
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 Super defence
-Bastion potion [<col=b599ff>#22405</col>]
-Battlemage potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 
 == 5302
 <col=f8707b>Paste</col><col=eeeeee> for:</col>
@@ -1167,7 +1164,7 @@ Menaphite Remedy
 Aga paste
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 Zamorak brew
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 Surge potion
 
 == 5936
@@ -1186,53 +1183,61 @@ Weapon poison++ [<col=b599ff>#5935</col>]
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Weapon poison++</col>:</col>
 Weapon poison++ [<col=b599ff>#5935</col>]
 
+== 5942
+<col=ffd700>Unfinished</col><col=eeeeee> for:</col>
+Antidote+ [<col=b599ff>#5935</col>]
+
 == 5943
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote+</col>:</col>
 Antidote+ [<col=b599ff>#5935</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Antidote+ mix
+Antidote+ mix [<col=b599ff>Antidote+</col>]
 
 == 5945
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote+</col>:</col>
 Antidote+ [<col=b599ff>#5935</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Antidote+ mix
+Antidote+ mix [<col=b599ff>Antidote+</col>]
 
 == 5947
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote+</col>:</col>
 Antidote+ [<col=b599ff>#5935</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Antidote+ mix
+Antidote+ mix [<col=b599ff>Antidote+</col>]
 
 == 5949
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote+</col>:</col>
 Antidote+ [<col=b599ff>#5935</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Antidote+ mix
+Antidote+ mix [<col=b599ff>Antidote+</col>]
+
+== 5951
+<col=ffd700>Unfinished</col><col=eeeeee> for:</col>
+Antidote++ [<col=b599ff>#5935</col>]
 
 == 5952
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote++</col>:</col>
 Antidote++ [<col=b599ff>#5935</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 
 == 5954
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote++</col>:</col>
 Antidote++ [<col=b599ff>#5935</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 
 == 5956
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote++</col>:</col>
 Antidote++ [<col=b599ff>#5935</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 
 == 5958
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote++</col>:</col>
 Antidote++ [<col=b599ff>#5935</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 
 == 6010
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
@@ -1300,23 +1305,23 @@ Saradomin brew
 
 == 7650
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
-Guthix balance
+Guthix balance [<col=b599ff>Restore potion</col>]
 
 == 7660
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Guthix balance</col>:</col>
-Guthix balance
+Guthix balance [<col=b599ff>Restore potion</col>]
 
 == 7662
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Guthix balance</col>:</col>
-Guthix balance
+Guthix balance [<col=b599ff>Restore potion</col>]
 
 == 7664
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Guthix balance</col>:</col>
-Guthix balance
+Guthix balance [<col=b599ff>Restore potion</col>]
 
 == 7666
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Guthix balance</col>:</col>
-Guthix balance
+Guthix balance [<col=b599ff>Restore potion</col>]
 
 == 9016
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -1338,25 +1343,25 @@ Magic essence
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic essence</col>:</col>
 Magic essence
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Magic essence mix
+Magic essence mix [<col=b599ff>Magic essence</col>]
 
 == 9022
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic essence</col>:</col>
 Magic essence
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Magic essence mix
+Magic essence mix [<col=b599ff>Magic essence</col>]
 
 == 9023
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic essence</col>:</col>
 Magic essence
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Magic essence mix
+Magic essence mix [<col=b599ff>Magic essence</col>]
 
 == 9024
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic essence</col>:</col>
 Magic essence
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Magic essence mix
+Magic essence mix [<col=b599ff>Magic essence</col>]
 
 == 9735
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -1370,49 +1375,49 @@ Combat potion
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Combat potion</col>:</col>
 Combat potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Combat mix
+Combat mix [<col=b599ff>Combat potion</col>]
 
 == 9741
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Combat potion</col>:</col>
 Combat potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Combat mix
+Combat mix [<col=b599ff>Combat potion</col>]
 
 == 9743
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Combat potion</col>:</col>
 Combat potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Combat mix
+Combat mix [<col=b599ff>Combat potion</col>]
 
 == 9745
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Combat potion</col>:</col>
 Combat potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Combat mix
+Combat mix [<col=b599ff>Combat potion</col>]
 
 == 9998
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Hunter potion</col>:</col>
 Hunter potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Hunting mix
+Hunting mix [<col=b599ff>Hunter potion</col>]
 
 == 10000
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Hunter potion</col>:</col>
 Hunter potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Hunting mix
+Hunting mix [<col=b599ff>Hunter potion</col>]
 
 == 10002
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Hunter potion</col>:</col>
 Hunter potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Hunting mix
+Hunting mix [<col=b599ff>Hunter potion</col>]
 
 == 10004
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Hunter potion</col>:</col>
 Hunter potion
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Hunting mix
+Hunting mix [<col=b599ff>Hunter potion</col>]
 
 == 10109
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -1440,23 +1445,23 @@ Harralander tar
 
 == 10925
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Sanfew serum</col>:</col>
-Sanfew serum
+Sanfew serum [<col=b599ff>Super restore</col>]
 
 == 10927
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Sanfew serum</col>:</col>
-Sanfew serum
+Sanfew serum [<col=b599ff>Super restore</col>]
 
 == 10929
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Sanfew serum</col>:</col>
-Sanfew serum
+Sanfew serum [<col=b599ff>Super restore</col>]
 
 == 10931
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Sanfew serum</col>:</col>
-Sanfew serum
+Sanfew serum [<col=b599ff>Super restore</col>]
 
 == 10937
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
-Sanfew serum
+Sanfew serum [<col=b599ff>Super restore</col>]
 
 == 11204
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Shrink-me-quick</col>:</col>
@@ -1472,390 +1477,394 @@ Imp repellent [<col=b599ff>#11264</col>]
 
 == 11324
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
-Attack mix
-Antipoison mix
-Relicym's mix
-Strength mix
-Restore mix
+Attack mix [<col=b599ff>Attack potion</col>]
+Antipoison mix [<col=b599ff>Antipoison</col>]
+Relicym's mix [<col=b599ff>Relicym's balm</col>]
+Strength mix [<col=b599ff>Strength potion</col>]
+Restore mix [<col=b599ff>Restore potion</col>]
 
 == 11326
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
-Energy mix
-Defence mix
-Agility mix
-Combat mix
-Prayer mix
-Superattack mix
-Anti-poison supermix
-Fishing mix
-Super energy mix
-Hunting mix
-Super strength mix
-Magic essence mix
-Super restore mix
-Super defence mix
-Antidote+ mix
-Antifire mix
-Ranging mix
-Magic mix
-Zamorak mix
-Stamina mix
-Extended antifire mix
-Ancient mix
-Super antifire mix
-Extended super antifire mix
+Energy mix [<col=b599ff>Energy potion</col>]
+Defence mix [<col=b599ff>Defence potion</col>]
+Agility mix [<col=b599ff>Agility potion</col>]
+Combat mix [<col=b599ff>Combat potion</col>]
+Prayer mix [<col=b599ff>Prayer potion</col>]
+Superattack mix [<col=b599ff>Super attack</col>]
+Anti-poison supermix [<col=b599ff>Superantipoison</col>]
+Fishing mix [<col=b599ff>Fishing potion</col>]
+Super energy mix [<col=b599ff>Super energy</col>]
+Hunting mix [<col=b599ff>Hunter potion</col>]
+Super strength mix [<col=b599ff>Super strength</col>]
+Magic essence mix [<col=b599ff>Magic essence</col>]
+Super restore mix [<col=b599ff>Super restore</col>]
+Super defence mix [<col=b599ff>Super defence</col>]
+Antidote+ mix [<col=b599ff>Antidote+</col>]
+Antifire mix [<col=b599ff>Antifire potion</col>]
+Ranging mix [<col=b599ff>Ranging potion</col>]
+Magic mix [<col=b599ff>Magic potion</col>]
+Zamorak mix [<col=b599ff>Zamorak brew</col>]
+Stamina mix [<col=b599ff>Stamina potion</col>]
+Extended antifire mix [<col=b599ff>Extended antifire</col>]
+Ancient mix [<col=b599ff>Ancient brew</col>]
+Super antifire mix [<col=b599ff>Super antifire potion</col>]
+Extended super antifire mix [<col=b599ff>Extended super antifire</col>]
 
 == 11429
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Attack mix</col>:</col>
-Attack mix
+Attack mix [<col=b599ff>Attack potion</col>]
 
 == 11431
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Attack mix</col>:</col>
-Attack mix
+Attack mix [<col=b599ff>Attack potion</col>]
 
 == 11433
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antipoison mix</col>:</col>
-Antipoison mix
+Antipoison mix [<col=b599ff>Antipoison</col>]
 
 == 11435
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antipoison mix</col>:</col>
-Antipoison mix
+Antipoison mix [<col=b599ff>Antipoison</col>]
 
 == 11437
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Relicym's mix</col>:</col>
-Relicym's mix
+Relicym's mix [<col=b599ff>Relicym's balm</col>]
 
 == 11439
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Relicym's mix</col>:</col>
-Relicym's mix
+Relicym's mix [<col=b599ff>Relicym's balm</col>]
 
 == 11441
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Strength mix</col>:</col>
-Strength mix
+Strength mix [<col=b599ff>Strength potion</col>]
 
 == 11443
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Strength mix</col>:</col>
-Strength mix
+Strength mix [<col=b599ff>Strength potion</col>]
 
 == 11445
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Combat mix</col>:</col>
-Combat mix
+Combat mix [<col=b599ff>Combat potion</col>]
 
 == 11447
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Combat mix</col>:</col>
-Combat mix
+Combat mix [<col=b599ff>Combat potion</col>]
 
 == 11449
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Restore mix</col>:</col>
-Restore mix
+Restore mix [<col=b599ff>Restore potion</col>]
 
 == 11451
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Restore mix</col>:</col>
-Restore mix
+Restore mix [<col=b599ff>Restore potion</col>]
 
 == 11453
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Energy mix</col>:</col>
-Energy mix
+Energy mix [<col=b599ff>Energy potion</col>]
 
 == 11455
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Energy mix</col>:</col>
-Energy mix
+Energy mix [<col=b599ff>Energy potion</col>]
 
 == 11457
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Defence mix</col>:</col>
-Defence mix
+Defence mix [<col=b599ff>Defence potion</col>]
 
 == 11459
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Defence mix</col>:</col>
-Defence mix
+Defence mix [<col=b599ff>Defence potion</col>]
 
 == 11461
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Agility mix</col>:</col>
-Agility mix
+Agility mix [<col=b599ff>Agility potion</col>]
 
 == 11463
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Agility mix</col>:</col>
-Agility mix
+Agility mix [<col=b599ff>Agility potion</col>]
 
 == 11465
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Prayer mix</col>:</col>
-Prayer mix
+Prayer mix [<col=b599ff>Prayer potion</col>]
 
 == 11467
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Prayer mix</col>:</col>
-Prayer mix
+Prayer mix [<col=b599ff>Prayer potion</col>]
 
 == 11469
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Superattack mix</col>:</col>
-Superattack mix
+Superattack mix [<col=b599ff>Super attack</col>]
 
 == 11471
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Superattack mix</col>:</col>
-Superattack mix
+Superattack mix [<col=b599ff>Super attack</col>]
 
 == 11473
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-poison supermix</col>:</col>
-Anti-poison supermix
+Anti-poison supermix [<col=b599ff>Superantipoison</col>]
 
 == 11475
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-poison supermix</col>:</col>
-Anti-poison supermix
+Anti-poison supermix [<col=b599ff>Superantipoison</col>]
 
 == 11477
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Fishing mix</col>:</col>
-Fishing mix
+Fishing mix [<col=b599ff>Fishing potion</col>]
 
 == 11479
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Fishing mix</col>:</col>
-Fishing mix
+Fishing mix [<col=b599ff>Fishing potion</col>]
 
 == 11481
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super energy mix</col>:</col>
-Super energy mix
+Super energy mix [<col=b599ff>Super energy</col>]
 
 == 11483
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super energy mix</col>:</col>
-Super energy mix
+Super energy mix [<col=b599ff>Super energy</col>]
 
 == 11485
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super strength mix</col>:</col>
-Super strength mix
+Super strength mix [<col=b599ff>Super strength</col>]
 
 == 11487
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super strength mix</col>:</col>
-Super strength mix
+Super strength mix [<col=b599ff>Super strength</col>]
 
 == 11489
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic essence mix</col>:</col>
-Magic essence mix
+Magic essence mix [<col=b599ff>Magic essence</col>]
 
 == 11491
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic essence mix</col>:</col>
-Magic essence mix
+Magic essence mix [<col=b599ff>Magic essence</col>]
 
 == 11493
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super restore mix</col>:</col>
-Super restore mix
+Super restore mix [<col=b599ff>Super restore</col>]
 
 == 11495
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super restore mix</col>:</col>
-Super restore mix
+Super restore mix [<col=b599ff>Super restore</col>]
 
 == 11497
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super defence mix</col>:</col>
-Super defence mix
+Super defence mix [<col=b599ff>Super defence</col>]
 
 == 11499
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super defence mix</col>:</col>
-Super defence mix
+Super defence mix [<col=b599ff>Super defence</col>]
 
 == 11501
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote+ mix</col>:</col>
-Antidote+ mix
+Antidote+ mix [<col=b599ff>Antidote+</col>]
 
 == 11503
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antidote+ mix</col>:</col>
-Antidote+ mix
+Antidote+ mix [<col=b599ff>Antidote+</col>]
 
 == 11505
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antifire mix</col>:</col>
-Antifire mix
+Antifire mix [<col=b599ff>Antifire potion</col>]
 
 == 11507
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Antifire mix</col>:</col>
-Antifire mix
+Antifire mix [<col=b599ff>Antifire potion</col>]
 
 == 11509
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ranging mix</col>:</col>
-Ranging mix
+Ranging mix [<col=b599ff>Ranging potion</col>]
 
 == 11511
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ranging mix</col>:</col>
-Ranging mix
+Ranging mix [<col=b599ff>Ranging potion</col>]
 
 == 11513
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic mix</col>:</col>
-Magic mix
+Magic mix [<col=b599ff>Magic potion</col>]
 
 == 11515
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Magic mix</col>:</col>
-Magic mix
+Magic mix [<col=b599ff>Magic potion</col>]
 
 == 11517
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Hunting mix</col>:</col>
-Hunting mix
+Hunting mix [<col=b599ff>Hunter potion</col>]
 
 == 11519
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Hunting mix</col>:</col>
-Hunting mix
+Hunting mix [<col=b599ff>Hunter potion</col>]
 
 == 11521
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Zamorak mix</col>:</col>
-Zamorak mix
+Zamorak mix [<col=b599ff>Zamorak brew</col>]
 
 == 11523
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Zamorak mix</col>:</col>
-Zamorak mix
+Zamorak mix [<col=b599ff>Zamorak brew</col>]
 
 == 11951
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended antifire</col>:</col>
-Extended antifire
+Extended antifire [<col=b599ff>Antifire potion</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended antifire mix
+Extended super antifire [<col=b599ff>Extended antifire</col>]
+Extended antifire mix [<col=b599ff>Extended antifire</col>]
 
 == 11953
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended antifire</col>:</col>
-Extended antifire
+Extended antifire [<col=b599ff>Antifire potion</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended antifire mix
+Extended super antifire [<col=b599ff>Extended antifire</col>]
+Extended antifire mix [<col=b599ff>Extended antifire</col>]
 
 == 11955
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended antifire</col>:</col>
-Extended antifire
+Extended antifire [<col=b599ff>Antifire potion</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended antifire mix
+Extended super antifire [<col=b599ff>Extended antifire</col>]
+Extended antifire mix [<col=b599ff>Extended antifire</col>]
 
 == 11957
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended antifire</col>:</col>
-Extended antifire
+Extended antifire [<col=b599ff>Antifire potion</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended antifire mix
+Extended super antifire [<col=b599ff>Extended antifire</col>]
+Extended antifire mix [<col=b599ff>Extended antifire</col>]
 
 == 11960
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended antifire mix</col>:</col>
-Extended antifire mix
+Extended antifire mix [<col=b599ff>Extended antifire</col>]
 
 == 11962
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended antifire mix</col>:</col>
-Extended antifire mix
+Extended antifire mix [<col=b599ff>Extended antifire</col>]
 
 == 11992
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Extended antifire
+Extended antifire [<col=b599ff>Antifire potion</col>]
 
 == 11994
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Extended antifire
+Extended antifire [<col=b599ff>Antifire potion</col>]
 
 == 12625
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Stamina potion</col>:</col>
-Stamina potion
+Stamina potion [<col=b599ff>Super energy</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended stamina potion
-Stamina mix
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
+Stamina mix [<col=b599ff>Stamina potion</col>]
 
 == 12627
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Stamina potion</col>:</col>
-Stamina potion
+Stamina potion [<col=b599ff>Super energy</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended stamina potion
-Stamina mix
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
+Stamina mix [<col=b599ff>Stamina potion</col>]
 
 == 12629
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Stamina potion</col>:</col>
-Stamina potion
+Stamina potion [<col=b599ff>Super energy</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended stamina potion
-Stamina mix
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
+Stamina mix [<col=b599ff>Stamina potion</col>]
 
 == 12631
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Stamina potion</col>:</col>
-Stamina potion
+Stamina potion [<col=b599ff>Super energy</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended stamina potion
-Stamina mix
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
+Stamina mix [<col=b599ff>Stamina potion</col>]
 
 == 12633
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Stamina mix</col>:</col>
-Stamina mix
+Stamina mix [<col=b599ff>Stamina potion</col>]
 
 == 12635
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Stamina mix</col>:</col>
-Stamina mix
+Stamina mix [<col=b599ff>Stamina potion</col>]
 
 == 12640
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Stamina potion
+Stamina potion [<col=b599ff>Super energy</col>]
 
 == 12641
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Stamina potion
+Stamina potion [<col=b599ff>Super energy</col>]
 
 == 12695
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super combat potion</col>:</col>
-Super combat potion
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super combat potion
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 12697
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super combat potion</col>:</col>
-Super combat potion
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super combat potion
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 12699
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super combat potion</col>:</col>
-Super combat potion
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super combat potion
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 12701
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super combat potion</col>:</col>
-Super combat potion
+Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine super combat potion
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 12905
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-venom</col>:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 
 == 12907
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-venom</col>:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 
 == 12909
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-venom</col>:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 
 == 12911
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-venom</col>:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 
 == 12913
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-venom+</col>:</col>
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 12915
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-venom+</col>:</col>
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 12917
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-venom+</col>:</col>
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 12919
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Anti-venom+</col>:</col>
-Anti-venom+
+Anti-venom+ [<col=b599ff>Anti-venom</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 12934
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Anti-venom
+Anti-venom [<col=b599ff>Antidote++</col>]
 
 == 21622
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -1863,130 +1872,130 @@ Compost potion
 
 == 21975
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Super antifire potion
-Extended super antifire
+Super antifire potion [<col=b599ff>Antifire potion</col>]
+Extended super antifire [<col=b599ff>Extended antifire</col>]
 
 == 21978
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire potion</col>:</col>
-Super antifire potion
+Super antifire potion [<col=b599ff>Antifire potion</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Super antifire mix
+Super antifire mix [<col=b599ff>Super antifire potion</col>]
 
 == 21981
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire potion</col>:</col>
-Super antifire potion
+Super antifire potion [<col=b599ff>Antifire potion</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Super antifire mix
+Super antifire mix [<col=b599ff>Super antifire potion</col>]
 
 == 21984
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire potion</col>:</col>
-Super antifire potion
+Super antifire potion [<col=b599ff>Antifire potion</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Super antifire mix
+Super antifire mix [<col=b599ff>Super antifire potion</col>]
 
 == 21987
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire potion</col>:</col>
-Super antifire potion
+Super antifire potion [<col=b599ff>Antifire potion</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Super antifire mix
+Super antifire mix [<col=b599ff>Super antifire potion</col>]
 
 == 21994
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire mix</col>:</col>
-Super antifire mix
+Super antifire mix [<col=b599ff>Super antifire potion</col>]
 
 == 21997
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire mix</col>:</col>
-Super antifire mix
+Super antifire mix [<col=b599ff>Super antifire potion</col>]
 
 == 22209
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire</col>:</col>
-Extended super antifire
+Extended super antifire [<col=b599ff>Extended antifire</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended super antifire mix
+Extended super antifire mix [<col=b599ff>Extended super antifire</col>]
 
 == 22212
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire</col>:</col>
-Extended super antifire
+Extended super antifire [<col=b599ff>Extended antifire</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended super antifire mix
+Extended super antifire mix [<col=b599ff>Extended super antifire</col>]
 
 == 22215
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire</col>:</col>
-Extended super antifire
+Extended super antifire [<col=b599ff>Extended antifire</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended super antifire mix
+Extended super antifire mix [<col=b599ff>Extended super antifire</col>]
 
 == 22218
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire</col>:</col>
-Extended super antifire
+Extended super antifire [<col=b599ff>Extended antifire</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Extended super antifire mix
+Extended super antifire mix [<col=b599ff>Extended super antifire</col>]
 
 == 22221
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire mix</col>:</col>
-Extended super antifire mix
+Extended super antifire mix [<col=b599ff>Extended super antifire</col>]
 
 == 22224
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire mix</col>:</col>
-Extended super antifire mix
+Extended super antifire mix [<col=b599ff>Extended super antifire</col>]
 
 == 22443
 <col=ffd700>Unfinished</col><col=eeeeee> for:</col>
-Bastion potion [<col=b599ff>#22405</col>]
-Battlemage potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 
 == 22449
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Battlemage potion</col>:</col>
-Battlemage potion [<col=b599ff>#22405</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine battlemage potion
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
 
 == 22452
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Battlemage potion</col>:</col>
-Battlemage potion [<col=b599ff>#22405</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine battlemage potion
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
 
 == 22455
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Battlemage potion</col>:</col>
-Battlemage potion [<col=b599ff>#22405</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine battlemage potion
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
 
 == 22458
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Battlemage potion</col>:</col>
-Battlemage potion [<col=b599ff>#22405</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine battlemage potion
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
 
 == 22461
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Bastion potion</col>:</col>
-Bastion potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine bastion potion
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
 
 == 22464
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Bastion potion</col>:</col>
-Bastion potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine bastion potion
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
 
 == 22467
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Bastion potion</col>:</col>
-Bastion potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine bastion potion
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
 
 == 22470
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Bastion potion</col>:</col>
-Bastion potion [<col=b599ff>#22405</col>]
+Bastion potion [<col=b599ff>#22446</col>]
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Divine bastion potion
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
 
 == 22873
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 Magic potion
-Battlemage potion [<col=b599ff>#22405</col>]
+Battlemage potion [<col=b599ff>#22446</col>]
 
 == 22879
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -1995,153 +2004,153 @@ Fishing potion
 
 == 23685
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super combat potion</col>:</col>
-Divine super combat potion
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 23688
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super combat potion</col>:</col>
-Divine super combat potion
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 23691
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super combat potion</col>:</col>
-Divine super combat potion
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 23694
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super combat potion</col>:</col>
-Divine super combat potion
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 23697
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super attack potion</col>:</col>
-Divine super attack potion
+Divine super attack potion [<col=b599ff>Super attack</col>]
 
 == 23700
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super attack potion</col>:</col>
-Divine super attack potion
+Divine super attack potion [<col=b599ff>Super attack</col>]
 
 == 23703
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super attack potion</col>:</col>
-Divine super attack potion
+Divine super attack potion [<col=b599ff>Super attack</col>]
 
 == 23706
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super attack potion</col>:</col>
-Divine super attack potion
+Divine super attack potion [<col=b599ff>Super attack</col>]
 
 == 23709
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super strength potion</col>:</col>
-Divine super strength potion
+Divine super strength potion [<col=b599ff>Super strength</col>]
 
 == 23712
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super strength potion</col>:</col>
-Divine super strength potion
+Divine super strength potion [<col=b599ff>Super strength</col>]
 
 == 23715
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super strength potion</col>:</col>
-Divine super strength potion
+Divine super strength potion [<col=b599ff>Super strength</col>]
 
 == 23718
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super strength potion</col>:</col>
-Divine super strength potion
+Divine super strength potion [<col=b599ff>Super strength</col>]
 
 == 23721
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super defence potion</col>:</col>
-Divine super defence potion
+Divine super defence potion [<col=b599ff>Super defence</col>]
 
 == 23724
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super defence potion</col>:</col>
-Divine super defence potion
+Divine super defence potion [<col=b599ff>Super defence</col>]
 
 == 23727
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super defence potion</col>:</col>
-Divine super defence potion
+Divine super defence potion [<col=b599ff>Super defence</col>]
 
 == 23730
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine super defence potion</col>:</col>
-Divine super defence potion
+Divine super defence potion [<col=b599ff>Super defence</col>]
 
 == 23733
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine ranging potion</col>:</col>
-Divine ranging potion
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
 
 == 23736
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine ranging potion</col>:</col>
-Divine ranging potion
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
 
 == 23739
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine ranging potion</col>:</col>
-Divine ranging potion
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
 
 == 23742
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine ranging potion</col>:</col>
-Divine ranging potion
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
 
 == 23745
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine magic potion</col>:</col>
-Divine magic potion
+Divine magic potion [<col=b599ff>Magic potion</col>]
 
 == 23748
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine magic potion</col>:</col>
-Divine magic potion
+Divine magic potion [<col=b599ff>Magic potion</col>]
 
 == 23751
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine magic potion</col>:</col>
-Divine magic potion
+Divine magic potion [<col=b599ff>Magic potion</col>]
 
 == 23754
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine magic potion</col>:</col>
-Divine magic potion
-
-== 23804
-<col=00ff00>Primary</col><col=eeeeee> for:</col>
-Divine super attack potion
-Divine super defence potion
-Divine super strength potion
-Divine ranging potion
-Divine magic potion
-Divine bastion potion
-Divine battlemage potion
-Divine super combat potion
+Divine magic potion [<col=b599ff>Magic potion</col>]
 
 == 23962
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Divine super attack potion
-Divine super defence potion
-Divine super strength potion
-Divine ranging potion
-Divine magic potion
-Divine bastion potion
-Divine battlemage potion
-Divine super combat potion
+Divine super attack potion [<col=b599ff>Super attack</col>]
+Divine super defence potion [<col=b599ff>Super defence</col>]
+Divine super strength potion [<col=b599ff>Super strength</col>]
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
+Divine magic potion [<col=b599ff>Magic potion</col>]
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
+
+== 23964
+<col=00ff00>Primary</col><col=eeeeee> for:</col>
+Divine super attack potion [<col=b599ff>Super attack</col>]
+Divine super defence potion [<col=b599ff>Super defence</col>]
+Divine super strength potion [<col=b599ff>Super strength</col>]
+Divine ranging potion [<col=b599ff>Ranging potion</col>]
+Divine magic potion [<col=b599ff>Magic potion</col>]
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
+Divine super combat potion [<col=b599ff>Super combat potion</col>]
 
 == 24623
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine battlemage potion</col>:</col>
-Divine battlemage potion
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
 
 == 24626
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine battlemage potion</col>:</col>
-Divine battlemage potion
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
 
 == 24629
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine battlemage potion</col>:</col>
-Divine battlemage potion
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
 
 == 24632
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine battlemage potion</col>:</col>
-Divine battlemage potion
+Divine battlemage potion [<col=b599ff>Battlemage potion</col>]
 
 == 24635
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine bastion potion</col>:</col>
-Divine bastion potion
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
 
 == 24638
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine bastion potion</col>:</col>
-Divine bastion potion
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
 
 == 24641
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine bastion potion</col>:</col>
-Divine bastion potion
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
 
 == 24644
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Divine bastion potion</col>:</col>
-Divine bastion potion
+Divine bastion potion [<col=b599ff>Bastion potion</col>]
 
 == 26231
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -2151,37 +2160,37 @@ Ancient brew
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ancient brew</col>:</col>
 Ancient brew
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Forgotten brew
-Ancient mix
+Forgotten brew [<col=b599ff>Ancient brew</col>]
+Ancient mix [<col=b599ff>Ancient brew</col>]
 
 == 26342
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ancient brew</col>:</col>
 Ancient brew
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Forgotten brew
-Ancient mix
+Forgotten brew [<col=b599ff>Ancient brew</col>]
+Ancient mix [<col=b599ff>Ancient brew</col>]
 
 == 26344
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ancient brew</col>:</col>
 Ancient brew
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Forgotten brew
-Ancient mix
+Forgotten brew [<col=b599ff>Ancient brew</col>]
+Ancient mix [<col=b599ff>Ancient brew</col>]
 
 == 26346
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ancient brew</col>:</col>
 Ancient brew
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Forgotten brew
-Ancient mix
+Forgotten brew [<col=b599ff>Ancient brew</col>]
+Ancient mix [<col=b599ff>Ancient brew</col>]
 
 == 26350
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ancient mix</col>:</col>
-Ancient mix
+Ancient mix [<col=b599ff>Ancient brew</col>]
 
 == 26353
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Ancient mix</col>:</col>
-Ancient mix
+Ancient mix [<col=b599ff>Ancient brew</col>]
 
 == 26368
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -2229,23 +2238,23 @@ Menaphite Remedy
 
 == 27616
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Forgotten brew
+Forgotten brew [<col=b599ff>Ancient brew</col>]
 
 == 27629
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Forgotten brew</col>:</col>
-Forgotten brew
+Forgotten brew [<col=b599ff>Ancient brew</col>]
 
 == 27632
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Forgotten brew</col>:</col>
-Forgotten brew
+Forgotten brew [<col=b599ff>Ancient brew</col>]
 
 == 27635
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Forgotten brew</col>:</col>
-Forgotten brew
+Forgotten brew [<col=b599ff>Ancient brew</col>]
 
 == 27638
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Forgotten brew</col>:</col>
-Forgotten brew
+Forgotten brew [<col=b599ff>Ancient brew</col>]
 
 == 27790
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
@@ -2257,23 +2266,23 @@ Irit tar
 
 == 29784
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 29824
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended anti-venom+</col>:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 29827
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended anti-venom+</col>:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 29830
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended anti-venom+</col>:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 29833
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended anti-venom+</col>:</col>
-Extended anti-venom+
+Extended anti-venom+ [<col=b599ff>Anti-venom+</col>]
 
 == 29993
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
@@ -2380,7 +2389,7 @@ Surge potion
 
 == 31469
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
-Haemostatic dressing
+Haemostatic dressing [<col=b599ff>Haemostatic poultice</col>]
 
 == 31481
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
@@ -2404,23 +2413,23 @@ Haemostatic poultice
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Haemostatic poultice</col>:</col>
 Haemostatic poultice
 <col=b599ff>Base</col><col=eeeeee> for:</col>
-Haemostatic dressing
+Haemostatic dressing [<col=b599ff>Haemostatic poultice</col>]
 
 == 31590
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Haemostatic dressing</col>:</col>
-Haemostatic dressing
+Haemostatic dressing [<col=b599ff>Haemostatic poultice</col>]
 
 == 31593
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Haemostatic dressing</col>:</col>
-Haemostatic dressing
+Haemostatic dressing [<col=b599ff>Haemostatic poultice</col>]
 
 == 31596
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Haemostatic dressing</col>:</col>
-Haemostatic dressing
+Haemostatic dressing [<col=b599ff>Haemostatic poultice</col>]
 
 == 31599
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Haemostatic dressing</col>:</col>
-Haemostatic dressing
+Haemostatic dressing [<col=b599ff>Haemostatic poultice</col>]
 
 == 31602
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super fishing potion</col>:</col>
@@ -2440,19 +2449,19 @@ Super fishing potion
 
 == 31614
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extreme energy potion</col>:</col>
-Extreme energy potion
+Extreme energy potion [<col=b599ff>Super energy</col>]
 
 == 31617
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extreme energy potion</col>:</col>
-Extreme energy potion
+Extreme energy potion [<col=b599ff>Super energy</col>]
 
 == 31620
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extreme energy potion</col>:</col>
-Extreme energy potion
+Extreme energy potion [<col=b599ff>Super energy</col>]
 
 == 31623
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extreme energy potion</col>:</col>
-Extreme energy potion
+Extreme energy potion [<col=b599ff>Super energy</col>]
 
 == 31626
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super hunter potion</col>:</col>
@@ -2472,19 +2481,19 @@ Super hunter potion
 
 == 31638
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended stamina potion</col>:</col>
-Extended stamina potion
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
 
 == 31641
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended stamina potion</col>:</col>
-Extended stamina potion
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
 
 == 31644
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended stamina potion</col>:</col>
-Extended stamina potion
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
 
 == 31647
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended stamina potion</col>:</col>
-Extended stamina potion
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
 
 == 31650
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Armadyl brew</col>:</col>
@@ -2534,9 +2543,9 @@ Super fishing potion
 
 == 32360
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
-Extreme energy potion
+Extreme energy potion [<col=b599ff>Super energy</col>]
 
 == 32362
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
-Extended stamina potion
+Extended stamina potion [<col=b599ff>Stamina potion</col>]
 
