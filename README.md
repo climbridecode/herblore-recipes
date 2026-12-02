@@ -1,50 +1,54 @@
 # Herblore Recipes
-Display tooltips on primary and secondary ingredients for Herblore.  
+Display tooltips on Herblore ingredients and potions.  
 I was collecting herbs on my low level ironman and had no idea what I could do with them as I was collecting them.  
-So I wrote this plugin to help me plan what potions I want to make as well as which herbs I want to pick up to save 
-precious inventory space.
+So I wrote this plugin to help me plan what potions I want to make as well as which herbs I want to pick up to save precious inventory space.
+
+It works in your inventory, bank (including placeholders), seed vault, and group storage. Standard potions, barbarian mixes, swamp tars, Sailing potions, and Mastering Mixology pastes are all covered.
+
+## Tooltip too large? Enable it with a keybind
+If tooltips get in your way, turn on `Use Tooltip Keybind` and set `Show Tooltip Keybind` in the plugin settings. Once that's on, the tooltip only shows while you hover over an item and hold your chosen key. You can also trim what appears in each line under [Config](#config).
 
 ## Plugin in action
-Tooltip on a finished potion, showing the ingredients.  
-![Potion Recipe](https://i.imgur.com/jzJFAaX.png "Potion Recipe")  
+Hover over a finished potion to see its recipe. If it's also a base for other potions (divine potions, super combat, barbarian mixes), those show up under `Base for:` no matter the dosage.  
+![Potion Recipe and Complex Bases](images/potion-and-complex-bases.png "Potion Recipe and Complex Bases")  
 
-Tooltip on a primary ingredient.  
-![Primary Ingredient](https://i.imgur.com/lwYsR9n.png "Primary Ingredient")  
+Primary ingredients list every potion they make, along with their Mastering Mixology paste.  
+![Primary Ingredient and Mixology Paste](images/primary-and-paste.png "Primary Ingredient and Mixology Paste")  
 
 Tooltip on an unfinished potion.  
 ![Unfinished Potion](https://i.imgur.com/9wAE2gw.png "Unfinished Potion")  
 
-Tooltip on a secondary ingredient.  
-![Secondary Ingredient](https://i.imgur.com/hCDBhZn.png "Secondary Ingredient")  
+Secondary ingredients show every potion they pair with.  
+![Secondary Ingredient](images/secondary-ingredient.png "Secondary Ingredient")  
 
-If a potion is an ingredient for another potion, it will show that.  
-The tooltip will show no matter the dosage of the potion.  
-![Higher Level Potion](https://i.imgur.com/uNr2S7f.png "Higher Level Potion")  
+When a potion doesn't use a regular vial of water, its base shows up in brackets (vial of blood, coconut milk, or another potion).  
+![Potion Base](images/potion-base.png "Potion Base")  
 
 If an ingredient is both a primary and a secondary for different potions, it will reflect that.  
-![Primary And Secondary](https://i.imgur.com/9h6Fzur.png "Primary and Secondary")  
+![Primary And Secondary](images/primary-and-secondary.png "Primary and Secondary")  
 
 Also shows up on Grimy herbs!  
-![Grimy](https://i.imgur.com/6eT1r4o.png "Grimy")  
+![Grimy](images/grimy-herb.png "Grimy")  
 
 And seeds!  
 ![Seeds](https://i.imgur.com/uz6xISY.png "Seeds")  
 Feature added thanks to this [raised issue](https://github.com/skiclimbcode/herblore-recipes/issues/3).
 
-Mastering Mixology pastes are covered too: herbs (clean, grimy or as seeds) show which paste they can be ground into,  
-and the paste itself lists the herbs that make it.  
+Mastering Mixology pastes work both ways. Clean herbs, grimy herbs, and seeds show which paste they grind into, and hovering over a paste lists the herbs that make it.
 
-You can display the tooltip with a custom keybind if you don't want it to be always present.  
-![Config](https://i.imgur.com/8ENRE9U.png "Config")  
-Feature added thanks to this [raised issue](https://github.com/skiclimbcode/herblore-recipes/issues/11)
+## Config
+You can turn individual item types, interfaces, and tooltip lines on or off in the plugin settings. That includes hiding primary or secondary ingredients, Herblore levels, potion bases, or Mixology pastes on herbs, as well as expanding Imp Repellent to list every flower instead of `Various flowers...`.
+
+![Config](images/config.png "Config")  
+Keybind feature added thanks to this [raised issue](https://github.com/skiclimbcode/herblore-recipes/issues/11).
 
 ## Things to know
-- The ingredients for some combination potions  (e.g. super combat potion) will show up as  
-  secondary ingredients even though they're technically primary ingredients.  
-  Example:  
-  ![Combination Potion](https://i.imgur.com/La4P6S2.png "Combination Potion")
-  
+- Turning off `Show Tooltip on Potions (Recipes)` still leaves `Base for:` tooltips on potions that go into other potions. Turn off `Show Tooltip on Complex Bases` too if you want those gone.
+- Keybind changes take effect once you click back into the game window.
 
 ## Issues
-If you have issues with this plugin, please let me know [here](https://github.com/skiclimbcode/herblore-recipes/issues/new).  
+If you have issues with this plugin, please let me know [here](https://github.com/climbridecode/herblore-recipes/issues/new).
+
+## Support
+If you find this plugin useful and want to buy me a coffee, you can do that [here](https://buymeacoffee.com/climbridecode).  
 Thanks!
