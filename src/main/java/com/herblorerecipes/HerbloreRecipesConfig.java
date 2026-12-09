@@ -68,7 +68,7 @@ public interface HerbloreRecipesConfig extends Config
 	)
 	default boolean showTooltipOnPotions()
 	{
-		return true;
+		return false;
 	}
 
 	@ConfigItem(
@@ -92,7 +92,7 @@ public interface HerbloreRecipesConfig extends Config
 	)
 	default boolean showTooltipOnComplex()
 	{
-		return true;
+		return false;
 	}
 
 	@ConfigItem(
@@ -152,7 +152,7 @@ public interface HerbloreRecipesConfig extends Config
 	)
 	default boolean showTooltipOnPastes()
 	{
-		return true;
+		return false;
 	}
 
 	@ConfigItem(
@@ -176,7 +176,7 @@ public interface HerbloreRecipesConfig extends Config
 	)
 	default boolean showTooltipOnPlaceholder()
 	{
-		return true;
+		return false;
 	}
 
 	@ConfigItem(
@@ -272,7 +272,7 @@ public interface HerbloreRecipesConfig extends Config
 	)
 	default boolean showPastesOnHerbs()
 	{
-		return true;
+		return false;
 	}
 
 	@ConfigItem(
@@ -284,7 +284,7 @@ public interface HerbloreRecipesConfig extends Config
 	)
 	default boolean showPotionBase()
 	{
-		return true;
+		return false;
 	}
 
 

@@ -326,6 +326,8 @@ lvl 78: Zamorak brew (1st: #269 - 2nd: #247)
 lvl 85: Zamorak mix [<col=b599ff>Zamorak brew</col>] (2nd: #11326)
 
 == 199
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #249)
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 lvl 18: Guthix rest tea [<col=b599ff>#4460</col>] (1st: #255 - 2nd: #249, #251)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
@@ -333,6 +335,8 @@ lvl 3: Attack potion (1st: #249 - 2nd: #221)
 lvl 19: Guam tar (1st: #249 - 2nd: #1939)
 
 == 201
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #251)
 <col=00ffff>Secondary</col><col=eeeeee> for:</col>
 lvl 18: Guthix rest tea [<col=b599ff>#4460</col>] (1st: #255 - 2nd: #249, #251)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
@@ -340,6 +344,8 @@ lvl 5: Antipoison (1st: #251 - 2nd: #235)
 lvl 31: Marrentill tar (1st: #251 - 2nd: #1939)
 
 == 203
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #253)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 12: Strength potion (1st: #253 - 2nd: #225)
 lvl 15: Serum 207 (1st: #253 - 2nd: #592)
@@ -347,6 +353,8 @@ lvl 52: Shrink-me-quick (1st: #253 - 2nd: #11205)
 lvl 39: Tarromin tar (1st: #253 - 2nd: #1939)
 
 == 205
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #255)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 18: Guthix rest tea [<col=b599ff>#4460</col>] (1st: #255 - 2nd: #249, #251)
 lvl 22: Compost potion (1st: #255 - 2nd: #21622)
@@ -358,11 +366,15 @@ lvl 54: Goading potion (1st: #255 - 2nd: #29993)
 lvl 44: Harralander tar (1st: #255 - 2nd: #1939)
 
 == 207
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #257)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 30: Defence potion (1st: #257 - 2nd: #239)
 lvl 38: Prayer potion (1st: #257 - 2nd: #231)
 
 == 209
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #259)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 45: Super attack (1st: #259 - 2nd: #221)
 lvl 48: Superantipoison (1st: #259 - 2nd: #235)
@@ -370,29 +382,39 @@ lvl 79: Antidote++ [<col=b599ff>#5935</col>] (1st: #259 - 2nd: #6051)
 lvl 55: Irit tar (1st: #259 - 2nd: #1939)
 
 == 211
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #261)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 50: Fishing potion (1st: #261 - 2nd: #231)
 lvl 52: Super energy (1st: #261 - 2nd: #2970)
 lvl 53: Hunter potion (1st: #261 - 2nd: #10111)
 
 == 213
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #263)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 55: Super strength (1st: #263 - 2nd: #225)
 lvl 60: Weapon poison (1st: #263 - 2nd: #241)
 
 == 215
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #265)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 66: Super defence (1st: #265 - 2nd: #239)
 lvl 80: Bastion potion [<col=b599ff>#22446</col>] (1st: #265 - 2nd: #245)
 lvl 80: Battlemage potion [<col=b599ff>#22446</col>] (1st: #265 - 2nd: #3138)
 
 == 217
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 60: Aga paste (1st: #267)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 72: Ranging potion (1st: #267 - 2nd: #245)
 lvl 85: Ancient brew (1st: #267 - 2nd: #26368)
 lvl 88: Menaphite Remedy (1st: #267 - 2nd: #27272)
 
 == 219
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #269)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 90: Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>] (1st: #269)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
@@ -460,6 +482,8 @@ lvl 80: Bastion potion [<col=b599ff>#22446</col>] (1st: #265 - 2nd: #245)
 lvl 78: Zamorak brew (1st: #269 - 2nd: #247)
 
 == 249
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #249)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 3: Attack potion (1st: #249 - 2nd: #221)
 lvl 19: Guam tar (1st: #249 - 2nd: #1939)
@@ -467,6 +491,8 @@ lvl 19: Guam tar (1st: #249 - 2nd: #1939)
 lvl 18: Guthix rest tea [<col=b599ff>#4460</col>] (1st: #255 - 2nd: #249, #251)
 
 == 251
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #251)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 5: Antipoison (1st: #251 - 2nd: #235)
 lvl 31: Marrentill tar (1st: #251 - 2nd: #1939)
@@ -474,6 +500,8 @@ lvl 31: Marrentill tar (1st: #251 - 2nd: #1939)
 lvl 18: Guthix rest tea [<col=b599ff>#4460</col>] (1st: #255 - 2nd: #249, #251)
 
 == 253
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #253)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 12: Strength potion (1st: #253 - 2nd: #225)
 lvl 15: Serum 207 (1st: #253 - 2nd: #592)
@@ -481,6 +509,8 @@ lvl 52: Shrink-me-quick (1st: #253 - 2nd: #11205)
 lvl 39: Tarromin tar (1st: #253 - 2nd: #1939)
 
 == 255
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #255)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 18: Guthix rest tea [<col=b599ff>#4460</col>] (1st: #255 - 2nd: #249, #251)
 lvl 22: Compost potion (1st: #255 - 2nd: #21622)
@@ -492,11 +522,15 @@ lvl 54: Goading potion (1st: #255 - 2nd: #29993)
 lvl 44: Harralander tar (1st: #255 - 2nd: #1939)
 
 == 257
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #257)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 30: Defence potion (1st: #257 - 2nd: #239)
 lvl 38: Prayer potion (1st: #257 - 2nd: #231)
 
 == 259
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #259)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 45: Super attack (1st: #259 - 2nd: #221)
 lvl 48: Superantipoison (1st: #259 - 2nd: #235)
@@ -504,29 +538,39 @@ lvl 79: Antidote++ [<col=b599ff>#5935</col>] (1st: #259 - 2nd: #6051)
 lvl 55: Irit tar (1st: #259 - 2nd: #1939)
 
 == 261
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #261)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 50: Fishing potion (1st: #261 - 2nd: #231)
 lvl 52: Super energy (1st: #261 - 2nd: #2970)
 lvl 53: Hunter potion (1st: #261 - 2nd: #10111)
 
 == 263
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #263)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 55: Super strength (1st: #263 - 2nd: #225)
 lvl 60: Weapon poison (1st: #263 - 2nd: #241)
 
 == 265
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #265)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 66: Super defence (1st: #265 - 2nd: #239)
 lvl 80: Bastion potion [<col=b599ff>#22446</col>] (1st: #265 - 2nd: #245)
 lvl 80: Battlemage potion [<col=b599ff>#22446</col>] (1st: #265 - 2nd: #3138)
 
 == 267
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 60: Aga paste (1st: #267)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 72: Ranging potion (1st: #267 - 2nd: #245)
 lvl 85: Ancient brew (1st: #267 - 2nd: #26368)
 lvl 88: Menaphite Remedy (1st: #267 - 2nd: #27272)
 
 == 269
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #269)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 78: Zamorak brew (1st: #269 - 2nd: #247)
 lvl 90: Super combat potion [<col=b599ff>Super attack, Super strength, Super defence</col>] (1st: #269)
@@ -739,6 +783,8 @@ lvl 3: Imp repellent [<col=b599ff>#11264</col>] (2nd: Various flowers...)
 lvl 3: Imp repellent [<col=b599ff>#11264</col>] (2nd: Various flowers...)
 
 == 2481
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #2481)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 69: Antifire potion (1st: #2481 - 2nd: #241)
 lvl 76: Magic potion (1st: #2481 - 2nd: #3138)
@@ -749,6 +795,8 @@ lvl 69: Antifire potion (1st: #2481 - 2nd: #241)
 lvl 76: Magic potion (1st: #2481 - 2nd: #3138)
 
 == 2485
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #2481)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 69: Antifire potion (1st: #2481 - 2nd: #241)
 lvl 76: Magic potion (1st: #2481 - 2nd: #3138)
@@ -758,6 +806,8 @@ lvl 76: Magic potion (1st: #2481 - 2nd: #3138)
 lvl 52: Super energy (1st: #261 - 2nd: #2970)
 
 == 2998
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #2998)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 34: Agility potion (1st: #2998 - 2nd: #2152)
 lvl 47: Goblin potion (1st: #2998 - 2nd: #26569)
@@ -765,6 +815,8 @@ lvl 68: Antidote+ [<col=b599ff>#5935</col>] (1st: #2998 - 2nd: #6049)
 lvl 81: Saradomin brew (1st: #2998 - 2nd: #6693)
 
 == 3000
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #3000)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 63: Super restore (1st: #3000 - 2nd: #223)
 
@@ -915,6 +967,8 @@ lvl 78: Divine magic potion [<col=b599ff>Magic potion</col>] (1st: #23964)
 lvl 83: Magic mix [<col=b599ff>Magic potion</col>] (2nd: #11326)
 
 == 3049
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #2998)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 34: Agility potion (1st: #2998 - 2nd: #2152)
 lvl 47: Goblin potion (1st: #2998 - 2nd: #26569)
@@ -922,6 +976,8 @@ lvl 68: Antidote+ [<col=b599ff>#5935</col>] (1st: #2998 - 2nd: #6049)
 lvl 81: Saradomin brew (1st: #2998 - 2nd: #6693)
 
 == 3051
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #3000)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 63: Super restore (1st: #3000 - 2nd: #223)
 
@@ -1004,20 +1060,28 @@ lvl 78: Zamorak brew (1st: #269 - 2nd: #247)
 lvl 82: Weapon poison++ [<col=b599ff>#5935</col>] (1st: #27790 - 2nd: #6018)
 
 == 5291
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #249)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 3: Attack potion (1st: #249 - 2nd: #221)
 
 == 5292
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #251)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 5: Antipoison (1st: #251 - 2nd: #235)
 
 == 5293
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #253)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 12: Strength potion (1st: #253 - 2nd: #225)
 lvl 15: Serum 207 (1st: #253 - 2nd: #592)
 lvl 52: Shrink-me-quick (1st: #253 - 2nd: #11205)
 
 == 5294
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Mox paste (1st: #255)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 18: Guthix rest tea [<col=b599ff>#4460</col>] (1st: #255 - 2nd: #249, #251)
 lvl 22: Compost potion (1st: #255 - 2nd: #21622)
@@ -1028,11 +1092,15 @@ lvl 36: Combat potion (1st: #255 - 2nd: #9736)
 lvl 54: Goading potion (1st: #255 - 2nd: #29993)
 
 == 5295
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #257)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 30: Defence potion (1st: #257 - 2nd: #239)
 lvl 38: Prayer potion (1st: #257 - 2nd: #231)
 
 == 5296
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #2998)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 34: Agility potion (1st: #2998 - 2nd: #2152)
 lvl 47: Goblin potion (1st: #2998 - 2nd: #26569)
@@ -1040,44 +1108,60 @@ lvl 68: Antidote+ [<col=b599ff>#5935</col>] (1st: #2998 - 2nd: #6049)
 lvl 81: Saradomin brew (1st: #2998 - 2nd: #6693)
 
 == 5297
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #259)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 45: Super attack (1st: #259 - 2nd: #221)
 lvl 48: Superantipoison (1st: #259 - 2nd: #235)
 lvl 79: Antidote++ [<col=b599ff>#5935</col>] (1st: #259 - 2nd: #6051)
 
 == 5298
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #261)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 50: Fishing potion (1st: #261 - 2nd: #231)
 lvl 52: Super energy (1st: #261 - 2nd: #2970)
 lvl 53: Hunter potion (1st: #261 - 2nd: #10111)
 
 == 5299
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #263)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 55: Super strength (1st: #263 - 2nd: #225)
 lvl 60: Weapon poison (1st: #263 - 2nd: #241)
 
 == 5300
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Lye paste (1st: #3000)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 63: Super restore (1st: #3000 - 2nd: #223)
 
 == 5301
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #265)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 66: Super defence (1st: #265 - 2nd: #239)
 lvl 80: Bastion potion [<col=b599ff>#22446</col>] (1st: #265 - 2nd: #245)
 lvl 80: Battlemage potion [<col=b599ff>#22446</col>] (1st: #265 - 2nd: #3138)
 
 == 5302
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #2481)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 69: Antifire potion (1st: #2481 - 2nd: #241)
 lvl 76: Magic potion (1st: #2481 - 2nd: #3138)
 
 == 5303
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 60: Aga paste (1st: #267)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 72: Ranging potion (1st: #267 - 2nd: #245)
 lvl 85: Ancient brew (1st: #267 - 2nd: #26368)
 lvl 88: Menaphite Remedy (1st: #267 - 2nd: #27272)
 
 == 5304
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 1: Aga paste (1st: #269)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 78: Zamorak brew (1st: #269 - 2nd: #247)
 lvl 94: Anti-venom+ [<col=b599ff>Anti-venom</col>] (1st: #269)
@@ -2205,15 +2289,45 @@ lvl 94: Extended anti-venom+ [<col=b599ff>Anti-venom+</col>] (1st: #29784)
 lvl 54: Goading potion (1st: #255 - 2nd: #29993)
 lvl 58: Prayer regeneration potion (1st: #30097 - 2nd: #29993)
 
+== 30005
+<col=42bb7b>To make</col><col=eeeeee> <col=00ffff>Mox paste</col>:</col>
+lvl 1: #249
+lvl 1: #251
+lvl 1: #253
+lvl 1: #255
+
+== 30007
+<col=42bb7b>To make</col><col=eeeeee> <col=00ffff>Aga paste</col>:</col>
+lvl 1: #259
+lvl 60: #30097
+lvl 1: #265
+lvl 1: #2481
+lvl 60: #267
+lvl 1: #269
+
+== 30009
+<col=42bb7b>To make</col><col=eeeeee> <col=00ffff>Lye paste</col>:</col>
+lvl 1: #257
+lvl 1: #2998
+lvl 1: #261
+lvl 1: #263
+lvl 1: #3000
+
 == 30088
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 60: Aga paste (1st: #30097)
 <col=ff8c67>Seed</col><col=eeeeee> for:</col>
 lvl 58: Prayer regeneration potion (1st: #30097 - 2nd: #29993)
 
 == 30094
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 60: Aga paste (1st: #30097)
 <col=70f8d0>Clean</col><col=eeeeee> for:</col>
 lvl 58: Prayer regeneration potion (1st: #30097 - 2nd: #29993)
 
 == 30097
+<col=f8707b>Paste</col><col=eeeeee> for:</col>
+lvl 60: Aga paste (1st: #30097)
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 58: Prayer regeneration potion (1st: #30097 - 2nd: #29993)
 

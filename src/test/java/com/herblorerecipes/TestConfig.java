@@ -4,10 +4,10 @@ package com.herblorerecipes;
 public class TestConfig implements HerbloreRecipesConfig
 {
 
-	public boolean potions = true;
+	public boolean potions = false;
 	public boolean primaries = true;
 	public boolean secondaries = true;
-	public boolean complex = true;
+	public boolean complex = false;
 	public boolean grimy = true;
 	public boolean unfinished = true;
 	public boolean seeds = true;
@@ -15,9 +15,20 @@ public class TestConfig implements HerbloreRecipesConfig
 	public boolean primaryIngredients = true;
 	public boolean secondaryIngredients = true;
 	public boolean impRepellentIngredients = false;
-	public boolean pastes = true;
-	public boolean pastesOnHerbs = true;
-	public boolean potionBase = true;
+	public boolean pastes = false;
+	public boolean pastesOnHerbs = false;
+	public boolean potionBase = false;
+
+	public static TestConfig allEnabled()
+	{
+		TestConfig config = new TestConfig();
+		config.potions = true;
+		config.complex = true;
+		config.pastes = true;
+		config.pastesOnHerbs = true;
+		config.potionBase = true;
+		return config;
+	}
 
 	@Override
 	public boolean showTooltipOnPotions()
