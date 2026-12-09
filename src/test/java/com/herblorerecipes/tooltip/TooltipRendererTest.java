@@ -31,6 +31,24 @@ public class TooltipRendererTest
 	}
 
 	@Test
+	public void defaultConfigShowsCompactIngredientTooltipsAndSkipsPotionsAndPastes()
+	{
+		assertEquals(
+			"Primary for:\n" +
+				"lvl 55: Super strength (1st: #" + ItemID.KWUARM + " - 2nd: #" + ItemID.LIMPWURT_ROOT + ")\n" +
+				"lvl 60: Weapon poison (1st: #" + ItemID.KWUARM + " - 2nd: #" + ItemID.DRAGON_SCALE_DUST + ")\n",
+			plain(ItemID.KWUARM));
+		assertEquals(
+			"Clean for:\n" +
+				"lvl 66: Super defence (1st: #" + ItemID.CADANTINE + " - 2nd: #" + ItemID.WHITE_BERRIES + ")\n" +
+				"lvl 80: Bastion potion (1st: #" + ItemID.CADANTINE + " - 2nd: #" + ItemID.WINE_OF_ZAMORAK + ")\n" +
+				"lvl 80: Battlemage potion (1st: #" + ItemID.CADANTINE + " - 2nd: #" + ItemID.CACTUS_POTATO + ")\n",
+			plain(ItemID.UNIDENTIFIED_CADANTINE));
+		assertEquals(null, plain(ItemID._4DOSE1ATTACK));
+		assertEquals(null, plain(ItemID.MM_MOX_PASTE));
+	}
+
+	@Test
 	public void cleanHerbShowsPasteThenPotions()
 	{
 		assertEquals(
@@ -41,7 +59,7 @@ public class TooltipRendererTest
 				"lvl 19: Guam tar (1st: #249 - 2nd: #1939)\n" +
 				"Secondary for:\n" +
 				"lvl 18: Guthix rest tea [#" + ItemID.CUP_HOT_WATER + "] (1st: #255 - 2nd: #249, #251)\n",
-			plain(ItemID.GUAM_LEAF));
+			plain(ItemID.GUAM_LEAF, TestConfig.allEnabled()));
 	}
 
 	@Test
@@ -55,7 +73,7 @@ public class TooltipRendererTest
 				"Clean for:\n" +
 				"lvl 3: Attack potion (1st: #249 - 2nd: #221)\n" +
 				"lvl 19: Guam tar (1st: #249 - 2nd: #1939)\n",
-			plain(ItemID.UNIDENTIFIED_GUAM));
+			plain(ItemID.UNIDENTIFIED_GUAM, TestConfig.allEnabled()));
 	}
 
 	@Test
@@ -66,25 +84,30 @@ public class TooltipRendererTest
 				"lvl 1: Mox paste (1st: #249)\n" +
 				"Seed for:\n" +
 				"lvl 3: Attack potion (1st: #249 - 2nd: #221)\n",
-			plain(ItemID.GUAM_SEED));
+			plain(ItemID.GUAM_SEED, TestConfig.allEnabled()));
 	}
 
 	@Test
 	public void pasteItemListsTheHerbsThatMakeIt()
 	{
+		TestConfig config = new TestConfig();
+		config.pastes = true;
+
 		assertEquals(
 			"To make Mox paste:\n" +
 				"lvl 1: #249\n" +
 				"lvl 1: #" + ItemID.MARENTILL + "\n" +
 				"lvl 1: #" + ItemID.TARROMIN + "\n" +
 				"lvl 1: #" + ItemID.HARRALANDER + "\n",
-			plain(ItemID.MM_MOX_PASTE));
+			plain(ItemID.MM_MOX_PASTE, config));
 	}
 
 	@Test
 	public void pasteItemKeepsTheHigherLevelHerbsDistinguishable()
 	{
-		String aga = plain(ItemID.MM_AGA_PASTE);
+		TestConfig config = new TestConfig();
+		config.pastes = true;
+		String aga = plain(ItemID.MM_AGA_PASTE, config);
 
 		assertTrue(aga, aga.contains("lvl 60: #" + ItemID.HUASCA + "\n"));
 		assertTrue(aga, aga.contains("lvl 60: #" + ItemID.DWARF_WEED + "\n"));
@@ -95,6 +118,7 @@ public class TooltipRendererTest
 	public void pasteItemHerbsFollowTheLevelToggleButNotTheIngredientToggles()
 	{
 		TestConfig config = new TestConfig();
+		config.pastes = true;
 		config.level = false;
 		config.primaryIngredients = false;
 		config.secondaryIngredients = false;
@@ -116,7 +140,7 @@ public class TooltipRendererTest
 				"lvl 3: Attack potion (1st: #249 - 2nd: #221)\n" +
 				"Base for:\n" +
 				"lvl 4: Attack mix [Attack potion] (2nd: #11324)\n",
-			plain(ItemID._4DOSE1ATTACK));
+			plain(ItemID._4DOSE1ATTACK, TestConfig.allEnabled()));
 	}
 
 	@Test
@@ -128,7 +152,7 @@ public class TooltipRendererTest
 	@Test
 	public void seedToggleHidesTheSeedAndItsPasteButNotOtherForms()
 	{
-		TestConfig config = new TestConfig();
+		TestConfig config = TestConfig.allEnabled();
 		config.seeds = false;
 
 		assertEquals(null, plain(ItemID.GUAM_SEED, config));
@@ -144,14 +168,14 @@ public class TooltipRendererTest
 
 		assertEquals(
 			"Secondary for:\n" +
-				"lvl 18: Guthix rest tea [#" + ItemID.CUP_HOT_WATER + "] (1st: #255 - 2nd: #249, #251)\n",
+				"lvl 18: Guthix rest tea (1st: #255 - 2nd: #249, #251)\n",
 			plain(ItemID.UNIDENTIFIED_GUAM, config));
 	}
 
 	@Test
 	public void primaryToggleHidesPasteOnCleanHerbs()
 	{
-		TestConfig config = new TestConfig();
+		TestConfig config = TestConfig.allEnabled();
 		config.primaries = false;
 
 		assertFalse(plain(ItemID.GUAM_LEAF, config).contains("Paste for:"));
@@ -161,7 +185,7 @@ public class TooltipRendererTest
 	@Test
 	public void potionToggleHidesPotionTooltips()
 	{
-		TestConfig config = new TestConfig();
+		TestConfig config = TestConfig.allEnabled();
 		config.potions = false;
 
 		assertFalse(plain(ItemID._4DOSE1ATTACK, config).contains("Requirements for"));
@@ -170,7 +194,7 @@ public class TooltipRendererTest
 	@Test
 	public void pasteToggleHidesThePasteItemTooltipButNotPotions()
 	{
-		TestConfig config = new TestConfig();
+		TestConfig config = TestConfig.allEnabled();
 		config.pastes = false;
 
 		assertEquals(null, plain(ItemID.MM_MOX_PASTE, config));
@@ -181,6 +205,7 @@ public class TooltipRendererTest
 	public void pasteItemTooltipDoesNotNeedThePotionToggle()
 	{
 		TestConfig config = new TestConfig();
+		config.pastes = true;
 		config.potions = false;
 
 		assertTrue(plain(ItemID.MM_MOX_PASTE, config).startsWith("To make Mox paste:"));
@@ -189,7 +214,7 @@ public class TooltipRendererTest
 	@Test
 	public void herbPasteToggleHidesPasteOnCleanGrimyAndSeedButKeepsTheirOtherSections()
 	{
-		TestConfig config = new TestConfig();
+		TestConfig config = TestConfig.allEnabled();
 		config.pastesOnHerbs = false;
 
 		String clean = plain(ItemID.GUAM_LEAF, config);
@@ -209,7 +234,7 @@ public class TooltipRendererTest
 	@Test
 	public void herbPasteToggleDoesNotAffectThePasteItemTooltip()
 	{
-		TestConfig config = new TestConfig();
+		TestConfig config = TestConfig.allEnabled();
 		config.pastesOnHerbs = false;
 
 		assertTrue(plain(ItemID.MM_MOX_PASTE, config).startsWith("To make Mox paste:"));
@@ -218,7 +243,7 @@ public class TooltipRendererTest
 	@Test
 	public void herbPasteAlsoNeedsTheHerbFormsOwnToggle()
 	{
-		TestConfig config = new TestConfig();
+		TestConfig config = TestConfig.allEnabled();
 		config.primaries = false;
 
 		assertFalse(plain(ItemID.GUAM_LEAF, config).contains("Paste for:"));
@@ -228,7 +253,7 @@ public class TooltipRendererTest
 	@Test
 	public void contentTogglesTrimTheLines()
 	{
-		TestConfig config = new TestConfig();
+		TestConfig config = TestConfig.allEnabled();
 		config.level = false;
 		config.primaryIngredients = false;
 		assertEquals(
@@ -252,7 +277,7 @@ public class TooltipRendererTest
 	{
 		assertEquals(
 			"Primary for:\n" +
-				"lvl 3: Imp repellent [#" + ItemID.II_ANCHOVY_OIL + "] (2nd: Various flowers...)\n",
+				"lvl 3: Imp repellent (2nd: Various flowers...)\n",
 			plain(ItemID.MARIGOLD));
 
 		TestConfig config = new TestConfig();
@@ -265,13 +290,15 @@ public class TooltipRendererTest
 	@Test
 	public void potionWithABaseThatIsNotWaterIsTaggedWithIt()
 	{
-		String cadantine = plain(ItemID.CADANTINE);
+		TestConfig config = new TestConfig();
+		config.potionBase = true;
+		String cadantine = plain(ItemID.CADANTINE, config);
 
 		assertTrue(cadantine, cadantine.contains("lvl 80: Bastion potion [#" + ItemID.VIAL_BLOOD + "] (1st: #"
 			+ ItemID.CADANTINE + " - 2nd: #" + ItemID.WINE_OF_ZAMORAK + ")\n"));
 		assertFalse(cadantine, cadantine.contains("Super defence ["));
 
-		String irit = plain(ItemID.IRIT_LEAF);
+		String irit = plain(ItemID.IRIT_LEAF, config);
 		assertTrue(irit, irit.contains("Antidote++ [#" + ItemID.VIAL_COCONUT_MILK + "]"));
 		assertFalse(irit, irit.contains("Superantipoison ["));
 	}
@@ -279,7 +306,10 @@ public class TooltipRendererTest
 	@Test
 	public void potionTooltipTagsItsOwnBase()
 	{
-		String bastion = plain(ItemID._4DOSEBASTION);
+		TestConfig config = new TestConfig();
+		config.potions = true;
+		config.potionBase = true;
+		String bastion = plain(ItemID._4DOSEBASTION, config);
 
 		assertTrue(bastion, bastion.contains("lvl 80: Bastion potion [#" + ItemID.VIAL_BLOOD + "]"));
 	}
@@ -287,15 +317,12 @@ public class TooltipRendererTest
 	@Test
 	public void baseTagCanBeSwitchedOff()
 	{
-		TestConfig config = new TestConfig();
-		config.potionBase = false;
-
-		String cadantine = plain(ItemID.CADANTINE, config);
+		String cadantine = plain(ItemID.CADANTINE);
 
 		assertTrue(cadantine, cadantine.contains("lvl 80: Bastion potion (1st: #"));
 		assertFalse(cadantine, cadantine.contains("["));
 
-		String amylase = plain(ItemID.AMYLASE, config);
+		String amylase = plain(ItemID.AMYLASE);
 		assertTrue(amylase, amylase.contains("lvl 77: Stamina potion (1st: #" + ItemID.AMYLASE + ")\n"));
 		assertFalse(amylase, amylase.contains("["));
 	}
@@ -303,17 +330,19 @@ public class TooltipRendererTest
 	@Test
 	public void complexPotionShowsItsBasePotion()
 	{
+		TestConfig config = TestConfig.allEnabled();
+
 		assertEquals(
 			"Primary for:\n" +
 				"lvl 77: Stamina potion [Super energy] (1st: #" + ItemID.AMYLASE + ")\n",
-			plain(ItemID.AMYLASE));
+			plain(ItemID.AMYLASE, config));
 
 		assertEquals(
 			"Primary for:\n" +
 				"lvl 84: Extended antifire [Antifire potion] (1st: #" + ItemID.LAVA_SHARD + ")\n",
-			plain(ItemID.LAVA_SHARD));
+			plain(ItemID.LAVA_SHARD, config));
 
-		String superCombat = plain(ItemID._4DOSE2COMBAT);
+		String superCombat = plain(ItemID._4DOSE2COMBAT, config);
 		assertTrue(superCombat, superCombat.contains(
 			"lvl 90: Super combat potion [Super attack, Super strength, Super defence] (1st: #" + ItemID.TORSTOL + ")\n"));
 	}
@@ -321,8 +350,10 @@ public class TooltipRendererTest
 	@Test
 	public void crystalDustShowsDivinePotionRecipesWithBases()
 	{
-		String dust = plain(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED);
-		String shard = plain(ItemID.PRIF_CRYSTAL_SHARD);
+		TestConfig config = new TestConfig();
+		config.potionBase = true;
+		String dust = plain(ItemID.PRIF_CRYSTAL_SHARD_CRUSHED, config);
+		String shard = plain(ItemID.PRIF_CRYSTAL_SHARD, config);
 
 		assertEquals(shard, dust);
 		assertTrue(dust, dust.contains(

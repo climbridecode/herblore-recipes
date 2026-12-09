@@ -14,7 +14,9 @@ public class TooltipCacheTest
 	@Test
 	public void pasteSurvivesAConfigReset()
 	{
-		TooltipCache cache = TooltipHarness.cache(new TestConfig());
+		TestConfig config = new TestConfig();
+		config.pastesOnHerbs = true;
+		TooltipCache cache = TooltipHarness.cache(config);
 		assertTrue(cache.get(ItemID.GUAM_LEAF).getText().contains("Mox paste"));
 
 		cache.reset();
