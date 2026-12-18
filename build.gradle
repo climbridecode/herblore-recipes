@@ -26,7 +26,7 @@ dependencies {
 }
 
 group = 'com.herblorerecipes'
-version = '1.8.3'
+version = '1.8.4'
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'

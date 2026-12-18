@@ -339,7 +339,8 @@ public class TooltipRendererTest
 
 		assertEquals(
 			"Primary for:\n" +
-				"lvl 84: Extended antifire [Antifire potion] (1st: #" + ItemID.LAVA_SHARD + ")\n",
+				"lvl 84: Extended antifire [Antifire potion] (1st: #" + ItemID.LAVA_SHARD + ")\n" +
+				"lvl 98: Extended super antifire [Super antifire potion] (1st: #" + ItemID.LAVA_SHARD + ")\n",
 			plain(ItemID.LAVA_SHARD, config));
 
 		String superCombat = plain(ItemID._4DOSE2COMBAT, config);
@@ -360,5 +361,25 @@ public class TooltipRendererTest
 			"lvl 70: Divine super attack potion [Super attack] (1st: #" + ItemID.PRIF_CRYSTAL_SHARD_CRUSHED + ")\n"));
 		assertTrue(dust, dust.contains(
 			"lvl 97: Divine super combat potion [Super combat potion] (1st: #" + ItemID.PRIF_CRYSTAL_SHARD_CRUSHED + ")\n"));
+	}
+
+	@Test
+	public void extendedSuperAntifireShowsBothRecipesAndDeduplicatesIdenticalLines()
+	{
+		assertEquals(
+			"Requirements for Extended super antifire:\n" +
+				"lvl 98: Extended super antifire [Extended antifire] (1st: #" + ItemID.CRUSHED_DRAGON_BONES + ")\n" +
+				"lvl 98: Extended super antifire [Super antifire potion] (1st: #" + ItemID.LAVA_SHARD + ")\n" +
+				"Base for:\n" +
+				"lvl 99: Extended super antifire mix [Extended super antifire] (2nd: #" + ItemID.BRUT_CAVIAR + ")\n",
+			plain(ItemID._4DOSE4ANTIDRAGON, TestConfig.allEnabled()));
+
+		TestConfig minimalPotion = new TestConfig();
+		minimalPotion.potions = true;
+		minimalPotion.primaryIngredients = false;
+		assertEquals(
+			"Requirements for Extended super antifire:\n" +
+				"lvl 98: Extended super antifire\n",
+			plain(ItemID._4DOSE4ANTIDRAGON, minimalPotion));
 	}
 }

@@ -691,6 +691,15 @@ public enum Potions
 			.ids(ImmutableSet.of(ItemID._1DOSE4ANTIDRAGON, ItemID._2DOSE4ANTIDRAGON, ItemID._3DOSE4ANTIDRAGON, ItemID._4DOSE4ANTIDRAGON))
 			.build()),
 
+	EXTENDED_SUPER_ANTIFIRE_ALT(Potion.builder()
+			.level(98)
+			.name("Extended super antifire")
+			.complexBase(ImmutableSet.of(SUPER_ANTIFIRE_POTION.potion))
+			.primary(ItemID.LAVA_SHARD)
+			.primaryAlt(ItemID.LAVA_SCALE)
+			.ids(ImmutableSet.of(ItemID._1DOSE4ANTIDRAGON, ItemID._2DOSE4ANTIDRAGON, ItemID._3DOSE4ANTIDRAGON, ItemID._4DOSE4ANTIDRAGON))
+			.build()),
+
 	// TARS
 	GUAM_TAR(Potion.builder()
 			.level(19)

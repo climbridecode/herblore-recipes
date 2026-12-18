@@ -1741,10 +1741,12 @@ lvl 91: Extended antifire mix [<col=b599ff>Extended antifire</col>] (2nd: #11326
 == 11992
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 84: Extended antifire [<col=b599ff>Antifire potion</col>] (1st: #11994)
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 
 == 11994
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 84: Extended antifire [<col=b599ff>Antifire potion</col>] (1st: #11994)
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 
 == 12625
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Stamina potion</col>:</col>
@@ -1879,24 +1881,28 @@ lvl 98: Extended super antifire [<col=b599ff>Extended antifire</col>] (1st: #219
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire potion</col>:</col>
 lvl 92: Super antifire potion [<col=b599ff>Antifire potion</col>] (1st: #21975)
 <col=b599ff>Base</col><col=eeeeee> for:</col>
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 lvl 98: Super antifire mix [<col=b599ff>Super antifire potion</col>] (2nd: #11326)
 
 == 21981
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire potion</col>:</col>
 lvl 92: Super antifire potion [<col=b599ff>Antifire potion</col>] (1st: #21975)
 <col=b599ff>Base</col><col=eeeeee> for:</col>
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 lvl 98: Super antifire mix [<col=b599ff>Super antifire potion</col>] (2nd: #11326)
 
 == 21984
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire potion</col>:</col>
 lvl 92: Super antifire potion [<col=b599ff>Antifire potion</col>] (1st: #21975)
 <col=b599ff>Base</col><col=eeeeee> for:</col>
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 lvl 98: Super antifire mix [<col=b599ff>Super antifire potion</col>] (2nd: #11326)
 
 == 21987
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Super antifire potion</col>:</col>
 lvl 92: Super antifire potion [<col=b599ff>Antifire potion</col>] (1st: #21975)
 <col=b599ff>Base</col><col=eeeeee> for:</col>
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 lvl 98: Super antifire mix [<col=b599ff>Super antifire potion</col>] (2nd: #11326)
 
 == 21994
@@ -1910,24 +1916,28 @@ lvl 98: Super antifire mix [<col=b599ff>Super antifire potion</col>] (2nd: #1132
 == 22209
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire</col>:</col>
 lvl 98: Extended super antifire [<col=b599ff>Extended antifire</col>] (1st: #21975)
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 <col=b599ff>Base</col><col=eeeeee> for:</col>
 lvl 99: Extended super antifire mix [<col=b599ff>Extended super antifire</col>] (2nd: #11326)
 
 == 22212
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire</col>:</col>
 lvl 98: Extended super antifire [<col=b599ff>Extended antifire</col>] (1st: #21975)
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 <col=b599ff>Base</col><col=eeeeee> for:</col>
 lvl 99: Extended super antifire mix [<col=b599ff>Extended super antifire</col>] (2nd: #11326)
 
 == 22215
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire</col>:</col>
 lvl 98: Extended super antifire [<col=b599ff>Extended antifire</col>] (1st: #21975)
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 <col=b599ff>Base</col><col=eeeeee> for:</col>
 lvl 99: Extended super antifire mix [<col=b599ff>Extended super antifire</col>] (2nd: #11326)
 
 == 22218
 <col=ec80ff>Requirements</col><col=eeeeee> for <col=00ffff>Extended super antifire</col>:</col>
 lvl 98: Extended super antifire [<col=b599ff>Extended antifire</col>] (1st: #21975)
+lvl 98: Extended super antifire [<col=b599ff>Super antifire potion</col>] (1st: #11994)
 <col=b599ff>Base</col><col=eeeeee> for:</col>
 lvl 99: Extended super antifire mix [<col=b599ff>Extended super antifire</col>] (2nd: #11326)
 

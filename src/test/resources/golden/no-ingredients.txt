@@ -637,10 +637,12 @@ Extended super antifire mix
 == 11992
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 Extended antifire
+Extended super antifire
 
 == 11994
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 Extended antifire
+Extended super antifire
 
 == 12640
 <col=00ff00>Primary</col><col=eeeeee> for:</col>

@@ -376,10 +376,12 @@ lvl 99: Extended super antifire mix (2nd: #11326)
 == 11992
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 84: Extended antifire (1st: #11994)
+lvl 98: Extended super antifire (1st: #11994)
 
 == 11994
 <col=00ff00>Primary</col><col=eeeeee> for:</col>
 lvl 84: Extended antifire (1st: #11994)
+lvl 98: Extended super antifire (1st: #11994)
 
 == 12640
 <col=00ff00>Primary</col><col=eeeeee> for:</col>

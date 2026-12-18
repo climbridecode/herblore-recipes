@@ -4,8 +4,10 @@ import com.herblorerecipes.HerbloreRecipesConfig;
 import com.herblorerecipes.model.Recipe;
 import java.awt.Color;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 import java.util.function.IntFunction;
 import java.util.stream.Collectors;
 import net.runelite.client.util.ColorUtil;
@@ -61,10 +63,14 @@ public final class TooltipRenderer
 				continue;
 			}
 			text.append(title(section)).append(LINE_BREAK);
+			Set<String> seenLines = new HashSet<>();
 			for (Recipe recipe : section.getRecipes())
 			{
 				String line = section.getRole() == ItemRole.PASTE_RECIPES ? herbLine(recipe) : line(recipe);
-				text.append(line).append(LINE_BREAK);
+				if (seenLines.add(line))
+				{
+					text.append(line).append(LINE_BREAK);
+				}
 			}
 		}
 		return text.length() == 0 ? Optional.empty() : Optional.of(text.toString());
