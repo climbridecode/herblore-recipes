@@ -11,7 +11,6 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -39,18 +38,13 @@ public final class RecipeIndex
 		Map<Integer, HerbForms> herbs = HerbForms.fromPotions(potions);
 		Builder builder = new Builder();
 
-		Set<Integer> potionIdsSeen = new HashSet<>();
 		for (Potion potion : potions)
 		{
 			Recipe recipe = Recipe.of(potion);
 
-			// an item id is a potion of the first recipe that lists it
 			for (int id : potion.getIds())
 			{
-				if (potionIdsSeen.add(id))
-				{
-					builder.add(id, ItemRole.POTION, ItemRole.POTION, recipe);
-				}
+				builder.add(id, ItemRole.POTION, ItemRole.POTION, recipe);
 			}
 
 			if (isImpRepellent(potion))

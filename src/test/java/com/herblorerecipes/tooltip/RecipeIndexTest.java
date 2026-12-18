@@ -140,6 +140,27 @@ public class RecipeIndexTest
 	}
 
 	@Test
+	public void extendedSuperAntifireIndexesBothCreationRecipes()
+	{
+		Section potion = section(ItemID._4DOSE4ANTIDRAGON, ItemRole.POTION).get();
+		assertEquals(Arrays.asList("Extended super antifire", "Extended super antifire"), names(potion));
+		assertEquals(
+			Arrays.asList(ItemID.CRUSHED_DRAGON_BONES, ItemID.LAVA_SHARD),
+			potion.getRecipes().stream().map(Recipe::getPrimary).collect(Collectors.toList()));
+		assertEquals(
+			Arrays.asList(Collections.singletonList("Extended antifire"), Collections.singletonList("Super antifire potion")),
+			potion.getRecipes().stream().map(Recipe::getComplexBases).collect(Collectors.toList()));
+
+		Section lavaShard = section(ItemID.LAVA_SHARD, ItemRole.PRIMARY).get();
+		Section lavaScale = section(ItemID.LAVA_SCALE, ItemRole.PRIMARY).get();
+		assertEquals(Arrays.asList("Extended antifire", "Extended super antifire"), names(lavaShard));
+		assertEquals(names(lavaShard), names(lavaScale));
+
+		Section superAntifireBase = section(ItemID._4DOSE3ANTIDRAGON, ItemRole.COMPLEX_BASE).get();
+		assertEquals(Arrays.asList("Extended super antifire", "Super antifire mix"), names(superAntifireBase));
+	}
+
+	@Test
 	public void unsetIngredientsAreNotIndexed()
 	{
 		// potions without a primary ingredient leave it as 0, which is also the id of a real item

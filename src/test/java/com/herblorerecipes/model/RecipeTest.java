@@ -50,6 +50,9 @@ public class RecipeTest
 			Collections.singletonList("Extended antifire"),
 			Recipe.of(Potions.EXTENDED_SUPER_ANTIFIRE.potion).getComplexBases());
 		assertEquals(
+			Collections.singletonList("Super antifire potion"),
+			Recipe.of(Potions.EXTENDED_SUPER_ANTIFIRE_ALT.potion).getComplexBases());
+		assertEquals(
 			Arrays.asList("Super attack", "Super strength", "Super defence"),
 			Recipe.of(Potions.SUPER_COMBAT_POTION.potion).getComplexBases());
 	}
