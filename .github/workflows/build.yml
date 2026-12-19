@@ -10,6 +10,33 @@ jobs:
       - name: Checkout sources
         uses: actions/checkout@v6
 
+      - name: Verify versions are in sync
+        run: |
+          GRADLE_VERSION=$(grep -E "^version[[:space:]]*=[[:space:]]*['\"]" build.gradle \
+            | head -n1 \
+            | sed -E "s/^version[[:space:]]*=[[:space:]]*['\"]([^'\"]+)['\"].*/\1/" \
+            | tr -d '\r' || true)
+          if [ -z "$GRADLE_VERSION" ]; then
+            echo "Could not parse version from build.gradle" >&2
+            exit 1
+          fi
+
+          PROPS_VERSION=$(grep -E "^version[[:space:]]*=" runelite-plugin.properties \
+            | head -n1 \
+            | sed -E "s/^version[[:space:]]*=[[:space:]]*//; s/[[:space:]]+$//" \
+            | tr -d '\r' || true)
+          if [ -z "$PROPS_VERSION" ]; then
+            echo "Could not parse version from runelite-plugin.properties" >&2
+            exit 1
+          fi
+
+          if [ "$GRADLE_VERSION" != "$PROPS_VERSION" ]; then
+            echo "Version mismatch: build.gradle has '$GRADLE_VERSION' but runelite-plugin.properties has '$PROPS_VERSION'" >&2
+            exit 1
+          fi
+
+          echo "Versions are in sync: $GRADLE_VERSION"
+
       - name: Setup Java
         uses: actions/setup-java@v5
         with:

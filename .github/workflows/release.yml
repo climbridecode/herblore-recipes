@@ -1,14 +1,16 @@
 name: Release and open plugin-hub PR
 
-# Triggered automatically after a PR is merged to main, only when build.gradle changes
-# (i.e. when you bump the version). Listening on `push` (not `release`) guarantees the
-# GitHub Release created below does NOT re-trigger this or any other workflow.
+# Triggered automatically after a PR is merged to main, only when build.gradle or
+# runelite-plugin.properties changes (i.e. when you bump the version). Listening on
+# `push` (not `release`) guarantees the GitHub Release created below does NOT
+# re-trigger this or any other workflow.
 on:
   push:
     branches:
       - main
     paths:
       - build.gradle
+      - runelite-plugin.properties
 
 # Lets the default GITHUB_TOKEN create the GitHub Release on THIS repo.
 permissions:
@@ -34,19 +36,35 @@ jobs:
           # Full history so we can reference the exact merge commit SHA.
           fetch-depth: 0
 
-      - name: Read version from build.gradle
+      - name: Read and verify version
         id: version
         run: |
-          VERSION=$(grep -E "^version\s*=\s*['\"]" build.gradle \
+          GRADLE_VERSION=$(grep -E "^version[[:space:]]*=[[:space:]]*['\"]" build.gradle \
             | head -n1 \
-            | sed -E "s/^version\s*=\s*['\"]([^'\"]+)['\"].*/\1/")
-          if [ -z "$VERSION" ]; then
+            | sed -E "s/^version[[:space:]]*=[[:space:]]*['\"]([^'\"]+)['\"].*/\1/" \
+            | tr -d '\r' || true)
+          if [ -z "$GRADLE_VERSION" ]; then
             echo "Could not parse version from build.gradle" >&2
             exit 1
           fi
-          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
-          echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
-          echo "Detected version: $VERSION"
+
+          PROPS_VERSION=$(grep -E "^version[[:space:]]*=" runelite-plugin.properties \
+            | head -n1 \
+            | sed -E "s/^version[[:space:]]*=[[:space:]]*//; s/[[:space:]]+$//" \
+            | tr -d '\r' || true)
+          if [ -z "$PROPS_VERSION" ]; then
+            echo "Could not parse version from runelite-plugin.properties" >&2
+            exit 1
+          fi
+
+          if [ "$GRADLE_VERSION" != "$PROPS_VERSION" ]; then
+            echo "Version mismatch: build.gradle has '$GRADLE_VERSION' but runelite-plugin.properties has '$PROPS_VERSION'" >&2
+            exit 1
+          fi
+
+          echo "version=$GRADLE_VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=v$GRADLE_VERSION" >> "$GITHUB_OUTPUT"
+          echo "Detected version: $GRADLE_VERSION"
 
       - name: Check if release already exists
         id: check
